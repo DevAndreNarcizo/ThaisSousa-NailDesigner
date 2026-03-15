@@ -1,9 +1,9 @@
 import { useState } from 'react'
-import { motion } from 'framer-motion'
-import { Send, CheckCircle, AlertCircle, Loader2 } from 'lucide-react'
-import axios from 'axios'
+import { Send, AlertCircle } from 'lucide-react'
 import { applyPhoneMask } from '../../hooks/usePhoneMask'
 import type { ContactFormData } from '../../types'
+
+const WHATSAPP_NUMBER = '556294076948'
 
 const SERVICES = [
   'Alongamento Molde F1 / Fibra de Vidro',
@@ -22,11 +22,8 @@ const INITIAL_FORM: ContactFormData = {
   message: '',
 }
 
-type Status = 'idle' | 'loading' | 'success' | 'error'
-
 export default function ContactForm() {
   const [form, setForm] = useState<ContactFormData>(INITIAL_FORM)
-  const [status, setStatus] = useState<Status>('idle')
   const [errors, setErrors] = useState<Partial<ContactFormData>>({})
 
   const validate = (): boolean => {
@@ -55,46 +52,13 @@ export default function ContactForm() {
     }
   }
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault()
     if (!validate()) return
 
-    setStatus('loading')
-    try {
-      await axios.post('/api/contact', form)
-      setStatus('success')
-      setForm(INITIAL_FORM)
-    } catch {
-      setStatus('error')
-    }
-  }
-
-  if (status === 'success') {
-    return (
-      <motion.div
-        initial={{ opacity: 0, scale: 0.95 }}
-        animate={{ opacity: 1, scale: 1 }}
-        className="flex flex-col items-center justify-center gap-5 py-12 text-center"
-      >
-        <div className="w-16 h-16 rounded-full bg-green-50 flex items-center justify-center">
-          <CheckCircle size={32} className="text-green-500" aria-hidden="true" />
-        </div>
-        <div>
-          <h3 className="font-playfair text-2xl font-semibold text-dark mb-2">
-            Mensagem enviada!
-          </h3>
-          <p className="font-lato text-sm text-text-main/65 leading-relaxed">
-            Obrigada pelo contato! Em breve entrarei em contato para confirmar seu agendamento.
-          </p>
-        </div>
-        <button
-          onClick={() => setStatus('idle')}
-          className="btn-outline text-xs mt-2"
-        >
-          Enviar nova mensagem
-        </button>
-      </motion.div>
-    )
+    const text = `Olá Thais! Vim pelo site e gostaria de agendar um horário. 😊\n\n*Nome:* ${form.name}\n*E-mail:* ${form.email}\n*Telefone:* ${form.phone}\n*Serviço:* ${form.service}\n*Mensagem:* ${form.message}`
+    window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`, '_blank')
+    setForm(INITIAL_FORM)
   }
 
   return (
@@ -178,31 +142,15 @@ export default function ContactForm() {
         />
       </FieldWrapper>
 
-      {/* Error state */}
-      {status === 'error' && (
-        <div className="flex items-center gap-2 p-3 bg-red-50 border border-red-200 rounded-lg text-red-600" role="alert">
-          <AlertCircle size={16} aria-hidden="true" />
-          <p className="font-lato text-sm">Erro ao enviar. Por favor, tente novamente ou entre em contato pelo WhatsApp.</p>
-        </div>
-      )}
-
       <button
         type="submit"
-        disabled={status === 'loading'}
-        className="btn-primary self-start mt-1 disabled:opacity-60 disabled:cursor-not-allowed disabled:hover:translate-y-0"
-        aria-label="Enviar mensagem"
+        className="btn-primary self-start mt-1"
+        aria-label="Enviar mensagem pelo WhatsApp"
       >
-        {status === 'loading' ? (
-          <>
-            <Loader2 size={16} className="animate-spin" aria-hidden="true" />
-            Enviando...
-          </>
-        ) : (
-          <>
-            <Send size={16} aria-hidden="true" />
-            Enviar Mensagem
-          </>
-        )}
+        <>
+          <Send size={16} aria-hidden="true" />
+          Enviar pelo WhatsApp
+        </>
       </button>
     </form>
   )
