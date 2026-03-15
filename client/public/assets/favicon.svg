@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C9A97A"/>
+      <stop offset="100%" stop-color="#D4A5A5"/>
+    </linearGradient>
+  </defs>
+  <!-- Nail shape -->
+  <rect x="18" y="10" width="28" height="40" rx="14" fill="url(#g)"/>
+  <!-- Shine -->
+  <ellipse cx="27" cy="22" rx="4" ry="7" fill="rgba(255,255,255,0.3)"/>
+  <!-- Letter T -->
+  <text x="32" y="36" font-family="Georgia,serif" font-size="16" font-weight="bold" fill="white" text-anchor="middle">T</text>
+</svg>
