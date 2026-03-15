@@ -1,9 +1,15 @@
-import { Suspense, lazy } from 'react'
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
+import { Suspense, lazy, useEffect } from 'react'
+import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom'
 import Navbar from './components/Navbar/Navbar'
 import Footer from './components/Footer/Footer'
 import WhatsAppButton from './components/WhatsAppButton/WhatsAppButton'
 import LoadingSpinner from './components/LoadingSpinner/LoadingSpinner'
+
+function ScrollToTop() {
+  const { pathname } = useLocation()
+  useEffect(() => { window.scrollTo(0, 0) }, [pathname])
+  return null
+}
 
 const Home = lazy(() => import('./pages/Home/Home'))
 const Services = lazy(() => import('./pages/Services/Services'))
@@ -13,6 +19,7 @@ const Contact = lazy(() => import('./pages/Contact/Contact'))
 export default function App() {
   return (
     <Router>
+      <ScrollToTop />
       <Navbar />
       <main>
         <Suspense fallback={<LoadingSpinner />}>
