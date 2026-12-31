@@ -1,66 +1,611 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Thais Sousa, nail designer em Goiânia | Monte a sua unha e agende</title>
+<meta name="description" content="Alongamento em molde F1 ou fibra de vidro, blindagem e esmaltação em gel com Thais Sousa, em Goiânia. Monte a sua unha e agende pelo WhatsApp.">
+<meta name="theme-color" content="#F9EEF3">
+<link rel="preload" as="image" href="/assets/mao.webp">
+<script>document.documentElement.className='js'</script>
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="canonical" href="https://thaissousa.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://thaissousa.vercel.app/">
+<meta property="og:title" content="Thais Sousa, nail designer em Goiânia | Monte a sua unha e agende">
+<meta property="og:description" content="Alongamento em molde F1 ou fibra de vidro, blindagem e esmaltação em gel com Thais Sousa, em Goiânia. Monte a sua unha e agende pelo WhatsApp.">
+<meta property="og:image" content="https://thaissousa.vercel.app/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Thais Sousa, nail designer em Goiânia | Monte a sua unha e agende">
+<meta name="twitter:description" content="Alongamento em molde F1 ou fibra de vidro, blindagem e esmaltação em gel com Thais Sousa, em Goiânia. Monte a sua unha e agende pelo WhatsApp.">
+<meta name="twitter:image" content="https://thaissousa.vercel.app/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NailSalon","name":"Thais Sousa Nail Designer","url":"https://thaissousa.vercel.app/","image":"https://thaissousa.vercel.app/og-image.jpg","telephone":"+556294076948","address":{"@type":"PostalAddress","streetAddress":"Avenida Parque Atheneu, Qd. 07, Lt. 23, Unidade 301, Sala 3","addressLocality":"Goiânia","addressRegion":"GO","postalCode":"74893-020","addressCountry":"BR"},"openingHours":"Mo-Sa 09:00-19:00","sameAs":["https://www.instagram.com/sousathais_nail/"]}</script>
+<style>
+@font-face{font-family:PF;font-weight:700;font-display:swap;src:url(/assets/pf.woff2) format("woff2")}
+@font-face{font-family:PF;font-weight:700;font-style:italic;font-display:swap;src:url(/assets/pfi.woff2) format("woff2")}
+@font-face{font-family:Lt;font-weight:400;font-display:swap;src:url(/assets/lato.woff2) format("woff2")}
+@font-face{font-family:Lt;font-weight:700;font-display:swap;src:url(/assets/latob.woff2) format("woff2")}
+@font-face{font-family:Cg;font-weight:600;font-style:italic;font-display:swap;src:url(/assets/corm.woff2) format("woff2")}
+:root{--fundo:#F9EEF3;--blush:#FFF0F5;--texto:#3D2030;--rosa:#E8457A;--rosa2:#C93368;--ameixa:#7C3263;--ameixa2:#5C2249;--escuro:#1C0F18;--topo:3.75rem}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{font:400 1rem/1.45 Lt,system-ui,sans-serif;color:var(--texto);background:var(--fundo);overflow-x:clip}
+h1,h2,h3{font-family:PF,Georgia,serif;line-height:1.08;font-weight:700;text-wrap:balance}
+h2{font-size:clamp(1.875rem,5vw,3.25rem)}
+em{color:var(--rosa2);font-style:italic}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:0.1875rem solid var(--ameixa);outline-offset:0.1875rem}
+.olho{font:600 italic 1.1875rem/1.2 Cg,Georgia,serif;color:var(--ameixa)}
 
-    <!-- SEO Meta Tags -->
-    <title>Thais Sousa | Nail Designer — Unhas Exclusivas com Sofisticação</title>
-    <meta name="description" content="Nail design exclusivo com precisão e cuidado. Alongamento em gel, unhas acrílicas, nail art personalizada e muito mais. Agende seu horário com Thais Sousa." />
-    <meta name="keywords" content="nail designer, unhas, gel, acrílico, nail art, alongamento, esmaltação, Thais Sousa" />
-    <meta name="author" content="Thais Sousa" />
-    <meta name="robots" content="index, follow" />
+header{position:fixed;inset:0 0 auto;height:var(--topo);z-index:30;background:var(--fundo);display:flex;align-items:center;gap:0.625rem;padding:0 max(0.875rem,4vw)}
+.marca{font:700 italic 1.375rem/1 PF,Georgia,serif;text-decoration:none;margin-right:auto;min-height:2.75rem;display:flex;flex-direction:column;justify-content:center}
+.marca small{font:700 0.75rem/1.4 Lt,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--ameixa);font-style:normal}
+.pausa{width:2.75rem;height:2.75rem;border-radius:50%;border:0.0938rem solid var(--ameixa);background:none;color:var(--ameixa);cursor:pointer;display:none;place-items:center}
+.js .pausa{display:grid}
 
-    <!-- Open Graph -->
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://sousathais-nail.vercel.app/" />
-    <meta property="og:title" content="Thais Sousa | Nail Designer" />
-    <meta property="og:description" content="Unhas que contam a sua história. Nail design exclusivo feito com precisão e cuidado." />
-    <meta property="og:image" content="/assets/og-image.jpg" />
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:0.625rem;min-height:3.25rem;padding:0.75rem 1.5rem;border-radius:6.1875rem;background:var(--rosa2);color:#fff;font:700 1.0625rem/1.2 Lt,sans-serif;text-decoration:none;border:0;box-shadow:0 0.5rem 1.375rem -0.625rem var(--rosa2);transition:transform .35s cubic-bezier(.3,2,.5,1),background .2s}
+.btn:hover{background:var(--ameixa);transform:translateY(-0.125rem)}
+.btn:active{transform:scale(.96)}
+.btn svg{width:1.3125rem;height:1.3125rem;fill:currentColor;flex:none}
+header .btn{display:none;min-height:2.75rem;font-size:0.9375rem;padding:0.5rem 1.25rem}
+.fixo{position:fixed;z-index:40;left:1rem;right:1rem;bottom:calc(0.75rem + env(safe-area-inset-bottom));transform:translateY(160%);visibility:hidden;transition:transform .45s cubic-bezier(.3,1.5,.5,1),visibility .45s}
+.fixo.on{transform:none;visibility:visible}
 
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Thais Sousa | Nail Designer" />
-    <meta name="twitter:description" content="Unhas que contam a sua história. Nail design exclusivo." />
+/* ---------- cena ---------- */
+#cena{position:relative}
+.palco{position:relative;min-height:100svh;padding:calc(var(--topo) + 0.25rem) max(1.125rem,4vw) 0.5rem;display:flex;flex-direction:column;align-items:center;text-align:center;overflow:hidden;isolation:isolate;
+ background:radial-gradient(55% 40% at 62% 46%,#fff 0,#fff0 75%),radial-gradient(75% 45% at 0 100%,#E8457A40,#E8457A00 70%),radial-gradient(60% 45% at 100% 8%,#7C326330,#7C326300 70%),linear-gradient(170deg,#FFF0F5,#F9EEF3)}
+.textura{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;fill:none;stroke-linecap:round}
+.textos{display:grid;width:100%;max-width:35rem}
+.passo{grid-area:1/1;align-self:center}
+h1{font-size:clamp(2rem,9.6vw,3rem)}
+.passo h2{font-size:clamp(1.6875rem,7.6vw,2.5rem)}
+.passo p{margin-top:0.25rem;font-size:0.9375rem}
+.passo .olho{margin:0}
+.js .passo{opacity:0;transform:translateY(1.625rem);visibility:hidden;transition:opacity .35s,transform .6s cubic-bezier(.3,1.6,.5,1),visibility .35s}
+.js .passo.on{opacity:1;transform:none;visibility:visible}
+.visual{flex:1 1 0;min-height:11.25rem;width:100%;max-width:37.5rem;display:grid;grid-template-columns:minmax(0,1fr) clamp(3.875rem,21vw,10.625rem);grid-template-rows:minmax(0,1fr);gap:0.375rem;margin-top:0.5rem}
+.moldura{position:relative;margin:0.875rem 0.5rem 1rem 0.75rem;min-height:0}
+.quadro{position:absolute;inset:0;padding:0.5rem;border-radius:50% 50% 1.875rem 1.875rem/36% 36% 1.875rem 1.875rem;overflow:hidden;background:linear-gradient(145deg,#fff,#FF85B3 28%,#E8457A 50%,#7C3263 78%,#FFF0F5);box-shadow:0 1.875rem 2.75rem -1.375rem #5C2249aa,0 0.5rem 1.125rem -0.5rem #3D203066}
+.lustro{position:absolute;top:-20%;bottom:-20%;left:0;width:40%;background:linear-gradient(90deg,#fff0,#fff,#fff0);transform:translateX(-140%) rotate(14deg)}
+.janela{position:relative;width:100%;height:100%;overflow:hidden;border-radius:50% 50% 1.4375rem 1.4375rem/36% 36% 1.4375rem 1.4375rem;background:var(--escuro)}
+.ft{position:absolute;inset:0;overflow:hidden}
+.ft+.ft{visibility:hidden}
+.ft img{width:100%;height:100%;object-fit:cover}
+.escorre{position:absolute;inset:0;z-index:99;transform:translateY(-200%);pointer-events:none;color:var(--c,#E8457A)}
+.escorre svg{position:absolute;top:calc(100% - 0.5625rem);left:0;width:100%;height:3.625rem;fill:currentColor}
+.selo{position:absolute;left:50%;bottom:-0.8125rem;transform:translateX(-50%);white-space:nowrap;background:#fff;color:var(--ameixa2);font:700 0.8125rem/1 Lt,sans-serif;padding:0.5rem 0.8125rem;border-radius:6.1875rem;box-shadow:0 0.5rem 1.125rem -0.5rem var(--ameixa2)}
+.halo{position:absolute;inset:-0.8125rem;overflow:hidden;pointer-events:none}
+.halo>div,.halo svg{position:absolute;inset:0;width:100%;height:100%}
+.halo path{fill:none;stroke:var(--c,#E8457A);stroke-width:1rem;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.halo path+path{stroke:#fff;stroke-width:0.1875rem;opacity:.6}
+.pincelao{position:absolute;left:0;top:0;width:0;height:0;opacity:0;z-index:3;pointer-events:none}
+.pincelao svg{position:absolute;left:-1.375rem;top:-6.5rem;width:2.75rem;height:7.5rem;overflow:visible;transform:scale(.72);transform-origin:50% 100%}
+@media (min-width:700px){.pincelao svg{transform:none}}
+.apoio{position:relative;min-height:0}
+.apoio svg,.leque svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.leque{position:relative;width:100%}
+.acoes{display:flex;flex-direction:column;align-items:center}
+.acoes .btn{width:min(22.5rem,calc(100vw - 2.25rem))}
+.lk{display:inline-flex;align-items:center;min-height:2.75rem;font-weight:700;color:var(--ameixa);text-underline-offset:0.25rem}
+.pontos{display:flex;gap:0.375rem;justify-content:center;height:0.375rem;margin:0.3125rem 0}
+.pontos i{width:0.375rem;height:0.375rem;border-radius:0.5625rem;background:var(--ameixa);opacity:.25;transition:opacity .3s,transform .4s}
+.pontos i.on{opacity:1;transform:scale(1.5)}
+.gota,.pingo{position:absolute;z-index:-1;border-radius:50%;pointer-events:none;left:0;top:0}
+.gota{width:12.5rem;height:12.5rem;margin:-6.25rem;background:radial-gradient(circle,color-mix(in srgb,var(--c,#E8457A) 30%,transparent) 0,color-mix(in srgb,var(--c,#E8457A) 17%,transparent) 45%,transparent 70%);transform:scale(0)}
+.pingo{width:1.375rem;height:1.375rem;margin:-0.6875rem;background:var(--c,#E8457A);opacity:0;z-index:1}
+.js #cena{height:calc(100svh + 5 * 32svh)}
+.js .palco{position:sticky;top:0;height:100svh;min-height:0}
+html:not(.js) .palco .visual{flex:none;height:58svh;grid-template-columns:1fr}
+html:not(.js) .apoio,html:not(.js) .halo{display:none}
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lato:wght@300;400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap"
-      rel="stylesheet"
-    />
+/* ---------- unhas (SVG) ---------- */
+.haste{stroke:#7C3263;stroke-opacity:.3;stroke-width:8;stroke-linecap:round}
+.acrilico{stroke:#fff;stroke-opacity:.85;stroke-width:4;stroke-linecap:round}
+.nat{fill:#F1C3BC}
+.brilho,.fosco,.cromo,.varre,.escudo,.vol{pointer-events:none}
+.cromo>rect{transform:translateX(var(--m,0))}
+.borda{fill:none;stroke:#5C2249;stroke-opacity:.45;stroke-width:1.2}
+.guia{fill:none;stroke:var(--ameixa);stroke-width:2.5;stroke-dasharray:6 6}
 
-    <!-- JSON-LD Structured Data -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "LocalBusiness",
-        "name": "Thais Sousa Nail Designer",
-        "description": "Nail design exclusivo com precisão e cuidado. Especialista em alongamento em gel, unhas acrílicas e nail art personalizada.",
-        "url": "https://sousathais-nail.vercel.app/",
-        "image": "/assets/og-image.jpg",
-        "priceRange": "$$",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Avenida Parque Atheneu Qd.07 Lt.23, Unidade 301 Sala 3",
-          "addressLocality": "Goiânia",
-          "addressRegion": "GO",
-          "postalCode": "74893-020",
-          "addressCountry": "BR"
-        },
-        "telephone": "+55-62-9407-6948",
-        "sameAs": [
-          "https://www.instagram.com/sousathais_nail/"
-        ],
-        "openingHours": "Mo-Sa 09:00-19:00",
-        "serviceType": ["Nail Art", "Alongamento em Gel", "Unhas Acrílicas", "Esmaltação em Gel"]
-      }
-    </script>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+/* ---------- monte ---------- */
+section.bl{padding:2.75rem max(1.125rem,5vw)}
+#monte{background:var(--blush);padding-top:calc(var(--topo) + 0.25rem);padding-bottom:2.5rem}
+.monte{max-width:67.5rem;margin:auto;display:grid;gap:0.875rem}
+.monte h2{font-size:clamp(1.75rem,7vw,3rem);text-align:center}
+.vitrine{position:relative;height:min(31svh,20.625rem);min-height:11.25rem;background:var(--blush)}
+.vitrine .leque{height:100%;min-height:0}
+.painel{display:grid;gap:0.5625rem;min-width:0}
+fieldset{border:0;min-width:0}
+legend{font-weight:700;font-size:0.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ameixa);margin-bottom:0.375rem}
+.ops{display:flex;flex-wrap:wrap;gap:0.5rem}
+.op{position:relative}
+.op input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}
+.op span{display:flex;align-items:center;justify-content:center;gap:0.375rem;min-height:2.75rem;padding:0.5rem 1rem;border-radius:6.1875rem;border:0.0938rem solid #7C326366;background:#fff;font-weight:700;font-size:0.9375rem;transition:transform .4s cubic-bezier(.3,2.2,.5,1)}
+.op input:checked+span{background:var(--ameixa);border-color:var(--ameixa);color:#fff;transform:scale(1.05)}
+.op input:focus-visible+span{outline:0.1875rem solid var(--rosa2);outline-offset:0.125rem}
+.tres .op{flex:1}
+.cores{justify-content:space-between;flex-wrap:nowrap;gap:0.25rem}
+.cores .op span{width:2.875rem;height:2.875rem;min-height:0;padding:0;border:0.1875rem solid #fff;box-shadow:0 0 0 0.0938rem #7C326355;background:radial-gradient(circle at 32% 28%,#fffb 0 8%,transparent 26%),var(--k)}
+.cores .op input:checked+span{background:radial-gradient(circle at 32% 28%,#fffb 0 8%,transparent 26%),var(--k);box-shadow:0 0 0 0.1875rem var(--ameixa);transform:scale(1.1)}
+select{width:100%;min-height:3rem;border-radius:0.875rem;border:0.0938rem solid #7C326366;background:#fff;color:var(--texto);font:700 1rem Lt,sans-serif;padding:0 0.875rem}
+.balao{background:#fff;border-radius:1.125rem 1.125rem 0.25rem 1.125rem;padding:0.75rem 1rem;box-shadow:0 0.625rem 1.625rem -1.125rem var(--ameixa2);font-size:1rem}
+.balao small{display:block;color:var(--ameixa);font-weight:700;font-size:0.75rem;margin-bottom:0.125rem}
+.nota{font-size:0.8125rem;color:var(--ameixa2);text-align:center}
+html:not(.js) .vitrine,html:not(.js) .so-js{display:none}
+html:not(.js) .textos{display:block}html:not(.js) .passo{margin-bottom:1.125rem}html:not(.js) .leque,html:not(.js) .pontos{display:none}
+
+/* ---------- serviços ---------- */
+.miolo{max-width:67.5rem;margin:auto}
+.servs{list-style:none;display:grid;gap:0 2.5rem;margin-top:1.375rem}
+.servs a{display:grid;grid-template-columns:1fr 2.75rem;align-items:center;gap:0.75rem;padding:0.875rem 0;border-top:0.0938rem solid #7C326333;text-decoration:none;min-height:4.5rem}
+.servs h3{font-size:1.25rem}
+.servs p{font-size:0.9375rem;margin-top:0.125rem}
+.servs i{width:2.75rem;height:2.75rem;border-radius:50%;display:grid;place-items:center;background:var(--rosa2);color:#fff;font-style:normal;font-size:1.25rem;transition:transform .5s cubic-bezier(.3,2.2,.5,1)}
+.servs a:hover i{transform:rotate(-45deg) scale(1.12)}
+
+/* ---------- fotos ---------- */
+#fotos{background:var(--escuro);color:var(--blush);padding:3rem 0;overflow:hidden}
+#fotos h2,#fotos .olho{padding:0 max(1.125rem,5vw)}
+#fotos .olho{color:#FFB8CF}
+.fita{display:flex;gap:0.875rem;margin-top:1.125rem;width:max-content;padding:0 1.125rem}
+.fita figure{position:relative;width:min(68vw,40svh,26.875rem);aspect-ratio:4/5;border-radius:12.5rem 12.5rem 1.25rem 1.25rem;overflow:hidden;flex:none;background:var(--ameixa2)}
+.fita+.fita figure{border-radius:1.25rem 1.25rem 12.5rem 12.5rem}
+.fita img{width:100%;height:100%;object-fit:cover}
+.fita figcaption{position:absolute;left:0.75rem;bottom:0.75rem;background:var(--blush);color:var(--texto);font-weight:700;font-size:0.875rem;padding:0.375rem 0.75rem;border-radius:6.1875rem}
+.fita+.fita figcaption{bottom:auto;top:0.75rem}
+html:not(.js) .fita,html.parado .fita{width:auto;overflow-x:auto}
+
+/* ---------- quem é e comentários ---------- */
+.quem{display:grid;gap:1.375rem}
+.retrato{width:min(100%,23.75rem);margin:auto;border-radius:62.4375rem 62.4375rem 1.5rem 1.5rem;overflow:hidden;border:0.375rem solid #fff;box-shadow:0.875rem 0.875rem 0 var(--rosa)}
+.retrato img{width:100%;aspect-ratio:4/4.4;object-fit:cover;object-position:50% 20%}
+.quem p{margin-top:0.75rem;max-width:46ch}
+.coments{list-style:none;display:flex;flex-wrap:wrap;gap:0.625rem;margin-top:0.625rem}
+.coments li{background:#fff;border-radius:1.25rem 1.25rem 1.25rem 0.25rem;padding:0.6875rem 1rem;font-size:1.0625rem;box-shadow:0 0.625rem 1.5rem -1.125rem var(--ameixa2)}
+.coments li:nth-child(even){background:var(--ameixa);color:#fff;border-radius:1.25rem 1.25rem 0.25rem 1.25rem}
+
+/* ---------- como agendar ---------- */
+#como{background:var(--blush)}
+.como{display:grid;gap:1.5rem;margin-top:1.375rem}
+.como ol{list-style:none;counter-reset:n;display:grid;gap:0.875rem}
+.como li{counter-increment:n;display:flex;gap:0.875rem;align-items:center}
+.como li::before{content:counter(n);width:2.75rem;height:3.25rem;flex:none;border-radius:1.375rem 1.375rem 0.625rem 0.625rem;background:linear-gradient(160deg,#FF85B3,var(--rosa) 45%,var(--ameixa));color:#fff;font:700 1.3125rem/3.25rem PF,serif;text-align:center;text-shadow:0 0.0625rem 0.1875rem #5C2249}
+.local{background:#fff;border-radius:1.5rem;padding:1.375rem;display:grid;gap:0.5rem;justify-items:start}
+.local address{font-style:normal}
+.local .btn{background:var(--ameixa);margin-top:0.375rem}
+.local .btn:hover{background:var(--ameixa2)}
+
+#fim{background:linear-gradient(150deg,var(--ameixa2),var(--ameixa));color:#fff;text-align:center;padding:3.5rem 1.125rem}
+#fim em{color:#FFC2D6}
+#fim .btn{margin-top:1.375rem;background:#fff;color:var(--ameixa2);width:min(22.5rem,100%)}
+#fim p{margin-top:0.75rem;font-size:0.9375rem}
+footer{background:var(--escuro);color:var(--blush);text-align:center;padding:0.75rem 1.125rem;font-size:0.8125rem}
+footer a{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 0.5rem}
+
+/* ---------- telas largas e baixas ---------- */
+@media (min-aspect-ratio:1/1) and (min-width:560px){
+.palco{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);grid-template-rows:1fr auto auto auto 1fr;column-gap:3vw;text-align:left}
+.textos{grid-area:2/1;justify-self:start}
+.pontos{grid-area:3/1;justify-content:flex-start;margin:1.125rem 0}
+.acoes{grid-area:4/1;align-items:flex-start;justify-self:start}
+.acoes .btn{width:auto}
+.palco .visual{grid-area:1/2/6/3;height:auto;align-self:stretch;min-height:0;max-width:56.25rem;margin:0;grid-template-columns:minmax(0,1fr) minmax(6.875rem,14.375rem);gap:2vw}
+.moldura{width:calc(100% - 1.75rem);max-width:37.5rem;justify-self:end;margin:1rem 0.5rem 1.625rem 0.875rem}
+html:not(.js) .palco .visual{height:80svh}
+h1{font-size:clamp(2.125rem,min(5.6vw,11vh),5.25rem)}
+.passo h2{font-size:clamp(1.75rem,min(4.2vw,9vh),3.875rem)}
+.passo p{font-size:clamp(1rem,1.4vw,1.25rem);max-width:34ch}
+.monte{grid-template-columns:1fr 1fr;column-gap:2.5rem;align-items:center;min-height:calc(100svh - var(--topo) - 2.75rem)}
+.monte h2{grid-column:1/-1}
+.vitrine{height:100%;max-height:35rem}
+.servs{grid-template-columns:1fr 1fr}
+.quem{grid-template-columns:2fr 3fr;gap:4rem;align-items:center}
+.como{grid-template-columns:1fr 1fr;align-items:center}
+.fita figure{width:34.5vw;height:min(43vw,72svh);aspect-ratio:auto}
+}
+@media (min-width:700px) and (max-aspect-ratio:1/1){.servs{grid-template-columns:1fr 1fr}.vitrine{height:38svh}.painel{max-width:35rem;margin:auto;width:100%}.textos .passo p{font-size:1.1875rem}.quem{grid-template-columns:2fr 3fr;gap:2.25rem;align-items:center}.fixo{left:50%;right:auto;width:26.25rem;margin-left:-13.125rem}}
+@media (min-width:900px){header .btn{display:inline-flex}.fixo{display:none}}
+@media (max-height:600px){
+:root{--topo:3.25rem}
+h1{font-size:1.875rem}.passo h2{font-size:1.5625rem}.passo p{font-size:0.875rem;line-height:1.35}.passo .olho{font-size:1rem}
+.acoes .btn{min-height:2.875rem}.acoes .lk{display:none}.visual{min-height:8.125rem}.selo{font-size:0.75rem;padding:0.375rem 0.625rem}
+.vitrine{height:9.375rem;min-height:0}
+}
+@media (max-height:600px) and (min-aspect-ratio:1/1){h1{font-size:2.125rem}.pontos{margin:0.5rem 0}.vitrine{height:calc(100svh - 7.5rem)}.painel{gap:0.5rem}}
+/* celular: a vitrine acompanha as opções */
+@media (max-aspect-ratio:1/1) and (min-height:600px){.vitrine{position:sticky;top:var(--topo);z-index:5}}
+
+@media (max-height:420px){section.bl{padding:1.5rem 4vw}#fotos{padding:1.5rem 0}.servs{grid-template-columns:1fr 1fr 1fr;margin-top:0.5rem}.servs h3{font-size:1rem}.servs p{display:none}.servs a{min-height:3.5rem;padding:0.375rem 0}.fita{margin-top:0.625rem}.fita figure{width:34.5vw;height:70svh;aspect-ratio:auto}.retrato{width:12.5rem}.quem{grid-template-columns:12.5rem 1fr;gap:1.75rem;align-items:center}.quem p{margin-top:0.375rem;font-size:0.875rem}.coments li{padding:0.375rem 0.75rem;font-size:0.875rem}.como{grid-template-columns:1fr 1fr;gap:1.125rem;margin-top:0.625rem}.local{padding:0.875rem}#fim{padding:1.75rem 1.125rem}}
+
+/* ---------- parado ---------- */
+.parado *,.parado *::before{transition:none!important}
+.parado #cena{height:auto}
+.parado .palco{position:relative;height:auto;min-height:100svh}
+.parado .textos{display:block}
+.parado .passo{opacity:1;transform:none;visibility:visible;margin-bottom:1.375rem}
+.parado .palco .visual{flex:none;height:56svh}
+.parado .pontos,.parado .gota,.parado .pingo{display:none}
+@media (min-aspect-ratio:1/1) and (min-width:560px){.parado .palco .visual{height:80svh;align-self:start;position:sticky;top:var(--topo)}.parado .textos{margin-top:8vh}}
+
+/* ---------- telas grandes: tudo escala pela largura e pela altura ---------- */
+@media (min-width:1441px){html{font-size:max(16px,min(1.111vw,2vh))}}
+@media (min-aspect-ratio:21/10) and (min-height:600px){.palco{padding-left:9vw;padding-right:9vw}.miolo,.monte{max-width:66vw}header{padding:0 9vw}}
+@media (min-aspect-ratio:3/1) and (min-height:600px){.palco{padding-left:14vw;padding-right:14vw}header{padding:0 14vw}.miolo,.monte{max-width:58vw}}
+/* celular deitado: o botão vai para a barra, nada flutua por cima do texto */
+@media (orientation:landscape) and (max-height:500px){.fixo{display:none}header .btn{display:inline-flex;min-height:2.75rem}}
+/* celular pequeno: menos altura */
+@media (max-width:340px){.js #cena{height:calc(100svh + 5 * 25svh)}section.bl{padding:1.75rem 1rem}#fotos{padding:1.75rem 0}.fita figure{width:60vw}.retrato{width:13rem}.coments li{padding:.4rem .7rem;font-size:.9rem}#fim{padding:2rem 1rem}}
+/* ajustes da revisão: a coluna das unhas soltas não espreme a foto; o leque acompanha as opções */
+.halo{visibility:hidden}/* só guia o pincel da abertura; o traço duplicava a moldura, torto, no modo parado */
+@media (min-aspect-ratio:1/1) and (min-width:560px){.palco .visual{grid-template-columns:minmax(0,1fr) clamp(4rem,13vw,14.375rem)}.vitrine{position:sticky;top:var(--topo);align-self:start}}
+@media (orientation:landscape) and (max-height:500px){.acoes .btn{padding:.5rem .875rem;font-size:.9375rem;gap:.5rem;white-space:nowrap}}
+@media (max-aspect-ratio:1/1) and (min-height:600px){.vitrine{margin-inline:-1rem;box-shadow:0 14px 14px -14px #5C224966}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="zap" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.300-2.900c-.3-.4.2-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.200s1 2.600 1.100 2.700c.1.2 1.900 2.900 4.600 4 1.700.700 2.400.800 3.200.700.5-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.2-1.200-.1-.1-.3-.2-.5-.3z"/></symbol>
+</svg>
+
+<header>
+  <a class="marca" href="#cena">Thais Sousa<small>Nail Designer</small></a>
+  <button class="pausa" type="button" aria-pressed="false" aria-label="Pausar movimento"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path class="ic" d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></button>
+  <a class="btn zap" data-msg href="https://wa.me/556294076948?text=Oi%2C%20Thais!%20Vim%20pelo%20seu%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio."><svg aria-hidden="true"><use href="#zap"/></svg>Agendar</a>
+</header>
+
+<main>
+<section id="cena" aria-label="Trabalhos reais, do formato ao acabamento">
+ <div class="palco">
+  <svg class="textura" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+   <path d="M-8 30C18 18 26 46 52 34S88 8 110 22" stroke="#E8457A" stroke-opacity=".09" stroke-width="84" vector-effect="non-scaling-stroke"/>
+   <path d="M-8 28C18 16 26 44 52 32S88 6 110 20" stroke="#fff" stroke-opacity=".7" stroke-width="10" vector-effect="non-scaling-stroke"/>
+   <path d="M-6 88C24 70 46 104 72 84S100 68 108 74" stroke="#7C3263" stroke-opacity=".08" stroke-width="110" vector-effect="non-scaling-stroke"/>
+   <path d="M-6 85C24 67 46 101 72 81S100 65 108 71" stroke="#fff" stroke-opacity=".6" stroke-width="12" vector-effect="non-scaling-stroke"/>
+  </svg>
+  <div class="gota"></div><div class="pingo"></div>
+  <div class="textos">
+    <div class="passo on"><p class="olho">Nail designer em Goiânia</p><h1>Unhas que <em>contam</em> a sua história</h1></div>
+    <div class="passo"><p class="olho">1. Alongamento</p><h2>Molde F1 ou <em>Fibra de Vidro</em></h2><p>Formato e comprimento, com resultado natural.</p></div>
+    <div class="passo"><p class="olho">2. Blindagem e cor em gel</p><h2>Protege e <em>ganha cor</em></h2><p>Reforço em gel e esmaltação de longa duração.</p></div>
+    <div class="passo"><p class="olho">3. Acabamento e decoração</p><h2>Do <em>seu jeito</em></h2><p>Brilhante, fosco, cromado, glitter ou traço.</p></div>
+  </div>
+  <div class="visual">
+   <div class="moldura">
+    <div class="halo" aria-hidden="true"><div><div><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M2 78C1 30 20 2 50 2S99 30 98 62"/><path d="M2 78C1 30 20 2 50 2S99 30 98 62"/></svg></div></div></div>
+    <figure class="quadro">
+     <i class="lustro"></i>
+     <div class="janela">
+      <div class="ft"><img src="/assets/mao.webp" width="825" height="793" fetchpriority="high" alt="Mão com unhas amendoadas rosadas cromadas, trabalho da Thais" style="object-position:58% 50%"></div>
+      <div class="ft"><img src="/assets/f1.webp" width="900" height="972" alt="Alongamento no molde F1, unhas amendoadas rosa claro" style="object-position:66% 50%"></div>
+      <div class="ft"><img src="/assets/fibra.webp" width="900" height="891" alt="Alongamento na fibra de vidro, unhas quadradas rosa e branco" style="object-position:38% 50%"></div>
+      <div class="ft"><img src="/assets/cromado.webp" width="900" height="1120" alt="Unhas amendoadas rosa cromado" style="object-position:40% 50%"></div>
+      <div class="ft"><img src="/assets/glitter.webp" width="800" height="1024" alt="Unhas stiletto rosa com pontas de glitter" style="object-position:70% 50%"></div>
+      <div class="ft"><img src="/assets/nude.webp" width="691" height="844" alt="Unhas nude com traço dourado" style="object-position:35% 50%"></div>
+      <div class="escorre" aria-hidden="true"><svg viewBox="0 0 100 58" preserveAspectRatio="none"><path d="M0 0H100V16C95 16 96 42 91 42S88 14 80 14S76 26 70 26S66 12 56 13S52 56 46 56S42 18 36 17S31 34 25 34S22 12 14 13S9 46 5 46S3 20 0 18Z"/></svg></div>
+     </div>
+    </figure>
+    <span class="selo">Trabalho real da Thais</span>
+    <div class="pincelao" aria-hidden="true"><svg viewBox="0 0 44 120"><path fill="var(--c,#E8457A)" d="M5 80Q2 118 22 118Q42 118 39 80Z"/><rect x="9" y="58" width="26" height="24" rx="3" fill="#FFF0F5" stroke="#7C3263" stroke-width="2"/><rect x="13" y="0" width="18" height="60" rx="9" fill="#1C0F18"/><rect x="17" y="6" width="3" height="44" rx="1.5" fill="#fff" opacity=".45"/></svg></div>
+   </div>
+   <div class="apoio" id="leque1" aria-hidden="true"></div>
+  </div>
+  <div class="pontos" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+  <div class="acoes">
+    <a class="btn zap" data-msg href="https://wa.me/556294076948?text=Oi%2C%20Thais!%20Vim%20pelo%20seu%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio."><svg aria-hidden="true"><use href="#zap"/></svg>Agendar no WhatsApp</a>
+    <a class="lk" href="#monte">Montar a minha unha</a>
+  </div>
+ </div>
+</section>
+
+<section id="monte" class="bl" aria-labelledby="h-monte">
+ <div class="monte">
+  <h2 id="h-monte">Monte a <em>sua</em> unha</h2>
+  <div class="vitrine"><div class="leque" id="leque2" role="img" aria-label="Prévia ilustrativa das unhas com as suas escolhas"></div></div>
+  <div class="painel">
+   <form class="so-js" id="form" onsubmit="return false" style="display:contents">
+    <fieldset><legend>Formato</legend><div class="ops tres">
+      <label class="op"><input type="radio" name="formato" value="quadrada"><span>Quadrada</span></label>
+      <label class="op"><input type="radio" name="formato" value="amendoada" checked><span>Amendoada</span></label>
+      <label class="op"><input type="radio" name="formato" value="stiletto"><span>Stiletto</span></label></div></fieldset>
+    <fieldset><legend>Cor: <span id="nomecor">rosa</span></legend><div class="ops cores">
+      <label class="op"><input type="radio" name="cor" value="rosa" data-k="#E8457A" aria-label="Rosa" checked><span style="--k:#E8457A"></span></label>
+      <label class="op"><input type="radio" name="cor" value="pink" data-k="#FF85B3" aria-label="Pink"><span style="--k:#FF85B3"></span></label>
+      <label class="op"><input type="radio" name="cor" value="rosa claro" data-k="#F6B9CA" aria-label="Rosa claro"><span style="--k:#F6B9CA"></span></label>
+      <label class="op"><input type="radio" name="cor" value="nude" data-k="#D69A86" aria-label="Nude"><span style="--k:#D69A86"></span></label>
+      <label class="op"><input type="radio" name="cor" value="ameixa" data-k="#7C3263" aria-label="Ameixa"><span style="--k:#7C3263"></span></label>
+      <label class="op"><input type="radio" name="cor" value="ameixa escura" data-k="#3F1532" aria-label="Ameixa escura"><span style="--k:#3F1532"></span></label></div></fieldset>
+    <fieldset><legend>Acabamento</legend><div class="ops tres">
+      <label class="op"><input type="radio" name="acab" value="brilhante" checked><span>Brilhante</span></label>
+      <label class="op"><input type="radio" name="acab" value="fosco"><span>Fosco</span></label>
+      <label class="op"><input type="radio" name="acab" value="cromado"><span>Cromado</span></label></div></fieldset>
+    <fieldset><legend>Serviço</legend><select name="servico" aria-label="Serviço">
+      <option>Esmaltação em Gel</option><option>Alongamento Molde F1 / Fibra de Vidro</option><option>Banho de Gel</option><option>Blindagem</option><option>Manutenção</option><option>Esmaltação Normal</option></select></fieldset>
+   </form>
+   <p class="balao" aria-live="polite"><small>Sua mensagem para a Thais</small><span id="msg">Oi, Thais! Quero agendar: Esmaltação em Gel, amendoada, rosa brilhante.</span></p>
+   <a class="btn zap" id="enviar" href="https://wa.me/556294076948?text=Oi%2C%20Thais!%20Quero%20agendar%3A%20Esmalta%C3%A7%C3%A3o%20em%20Gel%2C%20amendoada%2C%20rosa%20brilhante."><svg aria-hidden="true"><use href="#zap"/></svg>Enviar no WhatsApp</a>
+   <p class="nota">Prévia ilustrativa. Formato e cor você confirma com a Thais.</p>
+  </div>
+ </div>
+</section>
+
+<section class="bl" id="servicos" aria-labelledby="h-serv">
+ <div class="miolo">
+  <h2 id="h-serv">Para unhas <em>perfeitas</em></h2>
+  <ul class="servs">
+   <li><a data-s="Alongamento Molde F1 / Fibra de Vidro"><span><h3>Alongamento Molde F1 / Fibra de Vidro</h3><p>Resultado natural e resistente.</p></span><i aria-hidden="true">→</i></a></li>
+   <li><a data-s="Banho de Gel"><span><h3>Banho de Gel</h3><p>Brilho e proteção na unha natural.</p></span><i aria-hidden="true">→</i></a></li>
+   <li><a data-s="Blindagem"><span><h3>Blindagem</h3><p>Reforço com gel para a unha natural.</p></span><i aria-hidden="true">→</i></a></li>
+   <li><a data-s="Manutenção"><span><h3>Manutenção</h3><p>Reequilíbrio para manter no ponto.</p></span><i aria-hidden="true">→</i></a></li>
+   <li><a data-s="Esmaltação em Gel"><span><h3>Esmaltação em Gel</h3><p>Longa duração, brilhante ou fosca.</p></span><i aria-hidden="true">→</i></a></li>
+   <li><a data-s="Esmaltação Normal"><span><h3>Esmaltação Normal</h3><p>A tradicional, com variedade de cores.</p></span><i aria-hidden="true">→</i></a></li>
+  </ul>
+ </div>
+</section>
+
+<section id="fotos" aria-labelledby="h-fotos">
+  <p class="olho">Trabalhos da Thais</p>
+  <h2 id="h-fotos">Cada unha, uma história</h2>
+  <div class="fita">
+   <figure><img style="object-position:40% 45%" src="/assets/cromado.webp" width="900" height="1120" loading="lazy" alt="Unhas amendoadas rosa cromado"><figcaption>Rosa cromado</figcaption></figure>
+   <figure><img style="object-position:45% 55%" src="/assets/fibra.webp" width="900" height="891" loading="lazy" alt="Alongamento natural na fibra, unhas quadradas rosa e branco"><figcaption>Fibra de vidro</figcaption></figure>
+   <figure><img style="object-position:55% 55%" src="/assets/glitter.webp" width="800" height="1024" loading="lazy" alt="Unhas stiletto com pontas de glitter"><figcaption>Stiletto com glitter</figcaption></figure>
+   <figure><img style="object-position:42% 55%" src="/assets/anel.webp" width="1000" height="959" loading="lazy" alt="Mão com unhas amendoadas rosadas cromadas"><figcaption>Amendoada</figcaption></figure>
+  </div>
+  <div class="fita">
+   <figure><img style="object-position:40% 62%" src="/assets/nude.webp" width="800" height="981" loading="lazy" alt="Unhas nude com traço decorativo"><figcaption>Nude decorado</figcaption></figure>
+   <figure><img style="object-position:60% 40%" src="/assets/f1.webp" width="900" height="972" loading="lazy" alt="Alongamento natural no molde F1, unhas amendoadas rosa claro"><figcaption>Molde F1</figcaption></figure>
+   <figure><img src="/assets/cinza.webp" width="750" height="995" loading="lazy" alt="Unhas cinza claro segurando um frasco de esmalte"><figcaption>Cinza em gel</figcaption></figure>
+  </div>
+</section>
+
+<section class="bl" id="quem" aria-labelledby="h-quem">
+ <div class="miolo quem">
+  <div class="retrato"><img src="/assets/thais.webp" width="800" height="936" loading="lazy" alt="Thais Sousa sorrindo, com estante de esmaltes ao fundo"></div>
+  <div>
+   <p class="olho">Quem vai cuidar das suas mãos</p>
+   <h2 id="h-quem">Oi, eu sou a <em>Thais</em></h2>
+   <p>Sou nail designer, apaixonada por realçar a beleza e a feminilidade de cada cliente. Trabalho com técnicas modernas e personalizadas, para você se sentir confiante e poderosa.</p>
+   <h3 class="olho" style="margin-top:22px">Comentários no Instagram dela</h3>
+   <ul class="coments"><li>Ta linda arrasou querida</li><li>Lindo trabalho 👏👏</li><li>Perfeita 😍</li><li>Quem arrasa é ela ❤️💅</li><li>A melhor 😍❤️</li></ul>
+   <a class="lk" href="https://www.instagram.com/sousathais_nail/" target="_blank" rel="noopener">Ver @sousathais_nail</a>
+  </div>
+ </div>
+</section>
+
+<section class="bl" id="como" aria-labelledby="h-como">
+ <div class="miolo">
+  <h2 id="h-como">Como <em>agendar</em></h2>
+  <div class="como">
+   <ol><li>Escolha o serviço ou monte a sua unha</li><li>Envie a mensagem pronta no WhatsApp</li><li>Combine dia e horário com a Thais</li></ol>
+   <div class="local">
+    <h3>Parque Atheneu, Goiânia</h3>
+    <address>Avenida Parque Atheneu, Qd. 07, Lt. 23<br>Unidade 301, Sala 3<br>Goiânia, GO, 74893-020</address>
+    <p><strong>Segunda a sábado, das 9h às 19h</strong></p>
+    <a class="btn" href="https://maps.app.goo.gl/Mi8xaQy6F533sAxa7" target="_blank" rel="noopener">Abrir no mapa</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="fim" aria-labelledby="h-fim">
+  <h2 id="h-fim">Pronta para as unhas dos seus <em>sonhos?</em></h2>
+  <a class="btn zap" data-msg href="https://wa.me/556294076948?text=Oi%2C%20Thais!%20Vim%20pelo%20seu%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio."><svg aria-hidden="true"><use href="#zap"/></svg>Agendar no WhatsApp</a>
+  <p>WhatsApp (62) 9407-6948</p>
+</section>
+</main>
+<footer>© 2026 Thais Sousa · <a href="https://narcizotech.com.br" target="_blank" rel="noopener">Desenvolvido por Narcizo Tech</a></footer>
+<a class="btn zap fixo" data-msg href="https://wa.me/556294076948?text=Oi%2C%20Thais!%20Vim%20pelo%20seu%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio."><svg aria-hidden="true"><use href="#zap"/></svg>Agendar no WhatsApp</a>
+
+<script src="/assets/gsap.min.js"></script>
+<script src="/assets/ScrollTrigger.min.js"></script>
+<script>
+(()=>{
+const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)],H=document.documentElement;
+const zapURL=t=>'https://wa.me/556294076948?text='+encodeURIComponent(t);
+$$('[data-s]').forEach(a=>{a.href=zapURL('Oi, Thais! Quero agendar: '+a.dataset.s+'.');a.target='_blank';a.rel='noopener'});
+$$('.zap').forEach(a=>{a.target='_blank';a.rel='noopener'});
+if(!window.gsap){H.className='';window.__pronta=true;return}
+gsap.registerPlugin(ScrollTrigger);ScrollTrigger.config({ignoreMobileResize:true});
+
+let mover=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+const D=s=>mover?s:0;
+
+/* ---- tips em gel ---- */
+// sx,sy = ombro; a,b e c,d = pontos de controle da ponta (x em meia largura, y em comprimento)
+const F={quadrada:{sx:.98,sy:.9,a:.98,b:1.02,c:.74,d:1},amendoada:{sx:.95,sy:.56,a:.84,b:.86,c:.42,d:1.01},stiletto:{sx:.84,sy:.46,a:.55,b:.68,c:.1,d:.94}};
+const W=38,NS='http://www.w3.org/2000/svg';
+const caminho=(L,f)=>{const x=f.sx*W,y=-f.sy*L,a=f.a*W,b=-f.b*L,c=f.c*W,d=-f.d*L,m=Math.min(-L*.2,-23);
+ return `M${-W*.9} -16C${-W*.8} 10 ${W*.8} 10 ${W*.9} -16C${W*1.04} ${m} ${x} ${y*.72} ${x} ${y}C${a} ${b} ${c} ${d} 0 ${-L}C${-c} ${d} ${-a} ${b} ${-x} ${y}C${-x} ${y*.72} ${-W*1.04} ${m} ${-W*.9} -16Z`};
+const grad=(id,v,s)=>`<linearGradient id="${id}" x1="0" y1="0" x2="${v?0:1}" y2="${v?1:0}">${s.map(([o,c,a])=>`<stop offset="${o}" stop-color="${c}" stop-opacity="${a}"/>`).join('')}</linearGradient>`;
+const D0='#1C0F18',BR='#fff';
+// leque: cinco tips num anel; apoio: três tips soltos em coluna
+const LEQUE={vb:'0 28 440 402',pos:[-32,-16,0,16,32].map((a,i)=>({a,t:`translate(220 410) rotate(${a}) translate(0 -196)`,k:[.87,.96,1.04,.97,.88][i]}))};
+const APOIO={vb:'0 0 120 540',pos:[[62,168,-8,1],[56,350,7,1],[64,530,-6,1]].map(([x,y,a,k])=>({t:`translate(${x} ${y}) rotate(${a})`,k}))};
+let ids=0;
+function Leque(el,tipo){
+ const id=++ids,S=Object.assign({comp:150,cor:'#E8457A',acab:'brilhante',guia:0},F.amendoada),P=tipo.pos,u_=n=>`url(#${n}${id})`;
+ let h=`<svg xmlns="${NS}" viewBox="${tipo.vb}" preserveAspectRatio="xMidYMid meet"><defs>`
+ +grad('h'+id,0,[[0,D0,.55],[.2,D0,.12],[.38,BR,.22],[.55,BR,0],[.8,D0,.14],[1,D0,.5]])
+ +grad('v'+id,1,[[0,BR,.55],[.2,BR,.08],[.55,BR,0],[.82,D0,.06],[1,D0,.42]])
+ +grad('j'+id,1,[[0,BR,.25],[.25,BR,.95],[.7,BR,.5],[1,BR,.05]])
+ +grad('cr'+id,0,[[0,D0,.5],[.18,BR,.1],[.3,BR,.95],[.38,BR,.15],[.5,D0,.5],[.62,BR,.05],[.7,BR,.85],[.8,'#FF85B3',.3],[1,D0,.45]])
+ +grad('br'+id,0,[[0,BR,0],[.5,BR,.85],[1,BR,0]])
+ +grad('me'+id,1,[[0,BR,1],[.45,'#FF85B3',1],[.55,'#7C3263',1],[1,'#FFF0F5',1]])
+ +P.map((_,i)=>`<clipPath id="c${id}-${i}"><path class="forma"/></clipPath>`).join('')+'</defs>';
+ if(tipo===LEQUE)P.forEach(p=>{const r=p.a*Math.PI/180,d=`M220 410L${220+Math.sin(r)*200} ${410-Math.cos(r)*200}`;h+=`<path class="haste" d="${d}"/><path class="acrilico" d="${d}"/>`});
+ const coat='M-60 -420H60V-4Q34 18 12 4Q-6 -6 -22 8Q-40 20 -60 2Z';
+ P.forEach((p,i)=>h+=`<g transform="${p.t}"><g class="unha">
+  <path class="forma" transform="translate(9 12)" fill="#3D2030" opacity=".13"/><path class="forma" transform="translate(4 5)" fill="#3D2030" opacity=".18"/>
+  <path class="forma nat"/>
+  <g clip-path="url(#c${id}-${i})"><path class="velha" d="${coat}"/><path class="nova" d="${coat}"/>
+   <path class="forma vol" fill="${u_('h')}"/><path class="forma vol" fill="${u_('v')}"/>
+   <g class="cromo" opacity="0"><rect x="-90" y="-200" width="180" height="220" fill="${u_('cr')}"/></g>
+   <path class="fosco" d="${coat}" fill="#FFF0F5" opacity="0"/>
+   <path class="escudo" d="${coat}" fill="#fff" opacity="0"/>
+   <g class="brilho"><path class="b1" fill="${u_('j')}"/><path class="b2" fill="${u_('j')}" opacity=".7"/><path class="forma" transform="translate(-3 0)" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="3"/></g>
+   <g transform="rotate(22)"><rect class="varre" x="-22" y="-240" width="28" height="340" fill="${u_('br')}" opacity="0"/></g></g>
+  <path d="M${-W*.82} -13C${-W*.6} 9 ${W*.6} 9 ${W*.82} -13" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2.5" stroke-linecap="round"/>
+  <path class="forma borda"/><path class="guia" opacity="0"/>
+  <g class="pincel" opacity="0"><g transform="rotate(14)"><path class="cerda" d="M-21 -26Q-22 6 0 8Q22 6 21 -26Z"/><rect x="-14" y="-48" width="28" height="23" rx="3" fill="#FFF0F5" stroke="#7C3263" stroke-width="2"/><rect x="-8" y="-92" width="16" height="46" rx="8" fill="#1C0F18"/></g></g>
+ </g></g>`);
+ if(tipo===LEQUE)h+=`<circle cx="220" cy="410" r="14" fill="#FFF0F5" stroke="${u_('me')}" stroke-width="8"/>`;
+ el.innerHTML=h+'</svg>';
+ const U=$$('.unha',el).map((g,i)=>({g,i,formas:[...$$('.forma',g),$(`#c${id}-${i} path`,el)],k:P[i].k,
+  velha:$('.velha',g),nova:$('.nova',g),cromo:$('.cromo',g),fosco:$('.fosco',g),escudo:$('.escudo',g),varre:$('.varre',g),brilho:$('.brilho',g),b1:$('.b1',g),b2:$('.b2',g),guia:$('.guia',g),pincel:$('.pincel',g),cerda:$('.cerda',g),p:1,cor:S.cor}));
+ function desenha(){U.forEach(u=>{const L=S.comp*u.k,d=caminho(L,S);u.formas.forEach(p=>p.setAttribute('d',d));
+   u.b1.setAttribute('d',`M${-W*.66} -22C${-W*.82} ${-L*.42} ${-W*.56} ${-L*.68} ${-W*.14} ${-L*.82}C${-W*.34} ${-L*.62} ${-W*.42} ${-L*.38} ${-W*.36} -20Z`);
+   u.b2.setAttribute('d',`M${W*.56} -22C${W*.72} ${-L*.3} ${W*.62} ${-L*.46} ${W*.46} ${-L*.56}C${W*.52} ${-L*.38} ${W*.5} ${-L*.24} ${W*.46} -22Z`);
+   u.guia.setAttribute('d',caminho(150*u.k,S));u.guia.setAttribute('opacity',S.guia);
+   tinta(u)})}
+ function tinta(u){const L=S.comp*u.k;u.y=-(L+24)+u.p*(L+52);u.nova.setAttribute('transform',`translate(0 ${u.y})`);u.pincel.setAttribute('transform',`translate(0 ${Math.min(u.y,-6)})`)}
+ const fosca=()=>!S.nua&&S.acab==='fosco';
+ const api={S,
+  forma(n,comp,dur=1.1){gsap.to(S,{...F[n],comp:comp??S.comp,duration:D(dur),ease:'elastic.out(1,.55)',onUpdate:desenha,overwrite:'auto'});
+   if(mover)U.forEach(u=>{const o={s:.9};gsap.to(o,{s:1,duration:.8,delay:u.i*.05,ease:'elastic.out(1.2,.4)',onUpdate:()=>u.g.setAttribute('transform',`scale(${o.s})`)})})},
+  // pinta uma unha de cada vez; cor nula = unha natural
+  pinta(cor,{dur=.45,passo=.12,pincel=true,espera=0}={}){S.nua=!cor;
+   U.forEach(u=>{gsap.killTweensOf(u);u.velha.style.fill=u.p>.6&&u.cor?u.cor:'transparent';u.cor=cor;
+    if(!cor){u.nova.style.fill=u.velha.style.fill='transparent';u.p=0;u.pincel.setAttribute('opacity',0);tinta(u);return}
+    u.nova.style.fill=u.cerda.style.fill=cor;u.p=0;tinta(u);
+    if(!mover){u.p=1;tinta(u);return}
+    gsap.to(u,{p:1,duration:dur,delay:espera+u.i*passo,ease:'power1.inOut',onStart:()=>pincel&&u.pincel.setAttribute('opacity',1),onUpdate:()=>tinta(u),onComplete:()=>{u.pincel.setAttribute('opacity',0);u.i===U.length-1&&api.varre()}})});
+   api.acab(S.acab)},
+  acab(a){S.acab=a;U.forEach(u=>{gsap.to(u.brilho,{opacity:fosca()?0:S.nua?.6:1,duration:D(.3)});gsap.to(u.cromo,{opacity:!S.nua&&a==='cromado'?1:0,duration:D(.5),delay:D(u.i*.05)});gsap.to(u.fosco,{opacity:fosca()?.2:0,duration:D(.4)})});if(a!=='fosco'&&!S.nua)api.varre()},
+  varre(){if(!mover)return;U.forEach(u=>gsap.fromTo(u.varre,{attr:{x:-90},opacity:1},{attr:{x:70},opacity:1,duration:.8,delay:u.i*.09,ease:'power2.inOut',overwrite:true,onComplete:()=>gsap.set(u.varre,{opacity:0})}))},
+  blinda(on){U.forEach(u=>{gsap.killTweensOf(u.escudo);if(!on){gsap.set(u.escudo,{opacity:0});return}
+    gsap.fromTo(u.escudo,{y:-190,opacity:.7},{y:0,opacity:.22,duration:D(.9),delay:D(u.i*.1),ease:'power2.out'})});if(on)api.varre()},
+  guia(v){gsap.to(S,{guia:v,duration:D(.3),onUpdate:desenha})},
+  desenha};
+ desenha();U.forEach(u=>{u.nova.style.fill=u.cerda.style.fill=S.cor});
+ return api;
+}
+
+/* ---- cena presa ao scroll: foto real por passo ---- */
+const palco=$('.palco'),gota=$('.gota'),pingo=$('.pingo'),passos=$$('.passo'),pontos=$$('.pontos i');
+const fts=$$('.ft'),escorre=$('.escorre'),selo=$('.selo'),lustro=$('.lustro');
+const A=Leque($('#leque1'),APOIO);
+const esc={formato:'amendoada',cor:'rosa',k:'#E8457A',acab:'brilhante',servico:'Esmaltação em Gel'};
+// foto, passo, legenda, formato, comprimento, cor dos tips, acabamento, cor do esmalte que escorre
+const Q=[
+ [0,'Trabalho real da Thais','amendoada',150,'#E8457A','brilhante','#E8457A'],
+ [1,'Molde F1','amendoada',150,null,'brilhante','#F6B9CA'],
+ [1,'Fibra de vidro','quadrada',142,'#F6B9CA','brilhante','#FF85B3'],
+ [2,'Rosa cromado','amendoada',150,'#C93368','cromado','#C93368'],
+ [3,'Stiletto com glitter','stiletto',150,'#FF85B3','cromado','#7C3263'],
+ [3,'Nude com traço dourado','quadrada',136,'#D69A86','fosco','#D69A86']];
+let atual=0,z=1;
+function espalha(k,espera=0){
+ H.style.setProperty('--c',k);
+ const p=palco.getBoundingClientRect(),l=$('.moldura').getBoundingClientRect(),x=l.left-p.left+l.width/2,y=l.top-p.top+l.height*.5,s=Math.hypot(p.width,p.height)/80;
+ gsap.killTweensOf([gota,pingo]);
+ gsap.set(gota,{x,y,scale:mover?0:s});
+ if(!mover)return;
+ gsap.timeline({delay:espera}).set(pingo,{x:x+l.width*.5,y:y-l.height*.42,opacity:1,scale:1})
+  .to(pingo,{y:y+l.height*.42,duration:.5,ease:'power2.in'}).to(pingo,{scale:3,opacity:0,duration:.25})
+  .to(gota,{scale:s,duration:1.3,ease:'power3.out'},'-=.5');
+}
+function brilha(){if(mover)gsap.fromTo(lustro,{xPercent:-140,rotate:14},{xPercent:360,rotate:14,duration:1.1,ease:'power2.inOut',overwrite:true})}
+function troca(i,de){
+ const f=fts[i],ant=fts[de],img=f.firstElementChild;
+ gsap.killTweensOf([...fts,...fts.map(e=>e.firstElementChild),escorre]);
+ fts.forEach(e=>{if(e!==f&&e!==ant)e.style.visibility='hidden'});
+ gsap.set([ant,ant.firstElementChild],{yPercent:0});
+ ant.style.visibility=f.style.visibility='visible';f.style.zIndex=++z;
+ selo.textContent=Q[i][1];
+ if(!mover){gsap.set([f,img],{yPercent:0});ant!==f&&(ant.style.visibility='hidden');return}
+ gsap.fromTo(f,{yPercent:-100},{yPercent:0,duration:.8,ease:'power2.inOut'});
+ gsap.fromTo(img,{yPercent:100},{yPercent:0,duration:.8,ease:'power2.inOut'});
+ gsap.fromTo(escorre,{yPercent:-100},{yPercent:14,duration:.91,ease:'power2.inOut'});
+ gsap.fromTo(selo,{scale:.7},{scale:1,duration:.7,ease:'elastic.out(1.2,.5)'});
+ brilha();
+}
+function cena(n){
+ if(n===atual)return;const de=atual;atual=n;
+ const [passo,,forma,comp,cor,ac,escorrido]=Q[n];
+ passos.forEach((e,i)=>e.classList.toggle('on',i===passo));pontos.forEach((e,i)=>e.classList.toggle('on',i===passo));
+ espalha(escorrido,.35);troca(n,de);
+ A.blinda(n===3);A.guia(n===1?.9:0);A.S.acab=ac;
+ A.forma(forma,comp,n===1?1.6:1.1);A.pinta(cor,{espera:n===3?.5:0});
+}
+const progresso=p=>cena(Math.max(0,Math.min(5,Math.round(p*5))));
+
+/* ---- abertura: a moldura entra com mola e o pincel contorna o arco ---- */
+function abertura(){
+ const halo=$('.halo'),h1=halo.firstElementChild,h2=h1.firstElementChild,pin=$('.pincelao'),path=$('.halo path'),o={t:0};
+ gsap.from('.moldura',{y:46,scale:.88,rotate:-4,duration:1.2,ease:'elastic.out(1,.6)'});
+ gsap.fromTo(h1,{xPercent:-100},{xPercent:0,duration:1.3,delay:.25,ease:'power1.inOut'});
+ gsap.fromTo(h2,{xPercent:100},{xPercent:0,duration:1.3,delay:.25,ease:'power1.inOut'});
+ gsap.to(o,{t:1,duration:1.3,delay:.25,ease:'power1.inOut',onStart:()=>gsap.set(pin,{opacity:1}),onUpdate:()=>{
+   // o pincel acompanha a borda da cortina que revela o arco
+   const len=path.getTotalLength(),alvo=o.t*100;let lo=0,hi=len;for(let i=0;i<12;i++){const m=(lo+hi)/2;path.getPointAtLength(m).x<alvo?lo=m:hi=m}
+   const q=path.getPointAtLength(lo);gsap.set(pin,{x:q.x/100*halo.offsetWidth+halo.offsetLeft,y:q.y/100*halo.offsetHeight+halo.offsetTop,rotate:(q.x-50)*.8})},
+  onComplete:()=>gsap.to(pin,{opacity:0,y:'-=30',duration:.35})});
+ gsap.delayedCall(1.1,brilha);
+}
+
+/* ---- monte a sua ---- */
+const B=Leque($('#leque2'),LEQUE),form=$('#form'),enviar=$('#enviar');
+function monta(e){
+ const f=new FormData(form),cor=$('[name=cor]:checked',form),mudou=e&&e.target.name;
+ Object.assign(esc,{formato:f.get('formato'),cor:cor.value,k:cor.dataset.k,acab:f.get('acab'),servico:f.get('servico')});
+ $('#nomecor').textContent=esc.cor;
+ const m=`Oi, Thais! Quero agendar: ${esc.servico}, ${esc.formato}, ${esc.cor} ${esc.acab}.`;
+ $('#msg').textContent=m;enviar.href=zapURL(m);
+ if(!mudou)return;
+ $$('[data-msg]').forEach(a=>a.href=zapURL(m));
+ if(mover)gsap.fromTo('.balao',{scale:.95},{scale:1,duration:.6,ease:'elastic.out(1.2,.45)'});
+ if(mudou==='formato')B.forma(esc.formato,esc.formato==='quadrada'?132:150);
+ if(mudou==='cor'){B.S.acab=esc.acab;B.pinta(esc.k,{dur:.35,passo:.07,pincel:true})}
+ if(mudou==='acab')B.acab(esc.acab);
+ if(mudou==='servico'){B.forma(esc.formato,/Alongamento|Manutenção/.test(esc.servico)?150:/Gel$/.test(esc.servico)&&!/Banho/.test(esc.servico)?135:108);B.blinda(/Blindagem|Banho/.test(esc.servico))}
+}
+form.addEventListener('change',monta);monta();
+
+/* ---- entradas, fitas e botão fixo ---- */
+const fixo=$('.fixo'),vistos=new Set(),io=new IntersectionObserver(es=>{es.forEach(e=>vistos[e.isIntersecting?'add':'delete'](e.target));fixo.classList.toggle('on',!vistos.size)},{rootMargin:'0px 0px -24px'});
+$$('main .zap, #servicos .servs, .painel').forEach(a=>io.observe(a));
+const leg=new IntersectionObserver(es=>es.forEach(e=>e.target.style.opacity=e.intersectionRatio>.99?1:0),{threshold:[0,.99,1]});
+$$('.fita figcaption').forEach(f=>leg.observe(f));
+let ctx;
+function liga(){
+ H.classList.toggle('parado',!mover);
+ $('.pausa').setAttribute('aria-pressed',!mover);$('.pausa').setAttribute('aria-label',mover?'Pausar movimento':'Retomar movimento');
+ $('.pausa .ic').setAttribute('d',mover?'M3 2h4v12H3zM9 2h4v12H9z':'M4 2l10 6-10 6z');
+ ctx&&ctx.revert();ctx=null;
+ const volta=()=>{if(atual)troca(0,atual);atual=0;passos.forEach((e,i)=>e.classList.toggle('on',!mover||i===0));pontos.forEach((e,i)=>e.classList.toggle('on',i===0));
+  gsap.killTweensOf(A.S);Object.assign(A.S,F.amendoada,{comp:150,guia:0,acab:'brilhante'});A.desenha();A.blinda(false);A.pinta('#E8457A')};
+ if(!mover){volta();gsap.set('.pincelao',{opacity:0});gsap.set(['.moldura','.halo>div','.halo>div>div'],{clearProps:'all'});espalha('#E8457A');return}
+ volta();
+ ctx=gsap.context(()=>{
+  ScrollTrigger.create({trigger:'#cena',start:'top top',end:'bottom top+=60',onToggle:s=>H.classList.toggle('tom',s.isActive)});
+  ScrollTrigger.create({trigger:'#cena',start:'top top',end:'bottom bottom',onUpdate:s=>progresso(s.progress),onRefresh:s=>progresso(s.progress)});
+  $$('.apoio,.vitrine').forEach(v=>gsap.fromTo(v,{'--m':'-30px'},{'--m':'30px',ease:'none',scrollTrigger:{trigger:v.closest('section'),start:'top top',end:'bottom top',scrub:true}}));
+  $$('.fita').forEach((f,i)=>{const sobra=()=>Math.max(0,f.scrollWidth-H.clientWidth);
+   gsap.fromTo(f,{x:()=>i?-sobra():0},{x:()=>i?0:-sobra(),ease:'none',scrollTrigger:{trigger:f,start:'top 85%',end:'bottom 15%',scrub:.4,invalidateOnRefresh:true}})});
+  [['.servs li','#servicos .servs'],['.coments li','.coments'],['.como li','.como ol']].forEach(([s,t])=>
+   gsap.from(s,{y:34,scale:.92,opacity:0,duration:.7,ease:'back.out(2)',stagger:.08,scrollTrigger:{trigger:t,start:'top 90%',once:true}}));
+  gsap.from('.retrato',{y:60,rotate:-5,duration:1,ease:'back.out(1.8)',scrollTrigger:{trigger:'.retrato',start:'top 90%',once:true}});
+ });
+ ScrollTrigger.refresh();
+}
+addEventListener('pointermove',e=>{if(mover)$$('.cromo').forEach(c=>c.style.setProperty('--m',(e.clientX/innerWidth*70-35).toFixed(0)+'px'))},{passive:true});
+$('.pausa').onclick=()=>{mover=!mover;liga()};
+
+/* ---- início ---- */
+A.pinta(null);
+const animava=mover;
+liga();
+if(animava){abertura();espalha('#E8457A',.6);if(atual===0){A.pinta('#E8457A',{espera:.5,passo:.25,dur:.5})}}
+B.pinta(esc.k,{pincel:false,dur:0,passo:0});
+addEventListener('resize',()=>{if(innerWidth!==+palco.dataset.w){palco.dataset.w=innerWidth;espalha(Q[atual][6])}});
+palco.dataset.w=innerWidth;
+document.fonts.ready.then(()=>{ScrollTrigger.refresh();window.__pronta=true});
+})();
+</script>
+</body>
 </html>
