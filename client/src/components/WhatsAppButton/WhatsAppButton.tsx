@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 
-const WHATSAPP_NUMBER = '556294076948'
+const WHATSAPP_NUMBER = '5562994076948'
 const WHATSAPP_MESSAGE = 'Olá, Thais! Vim pelo seu site e gostaria de agendar um horário. 💅'
 
 export default function WhatsAppButton() {

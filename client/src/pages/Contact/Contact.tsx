@@ -2,14 +2,14 @@ import { motion } from 'framer-motion'
 import { Instagram, MapPin, Clock, Phone } from 'lucide-react'
 import ContactForm from '../../components/ContactForm/ContactForm'
 
-const WHATSAPP_NUMBER = '556294076948'
+const WHATSAPP_NUMBER = '5562994076948'
 const INSTAGRAM_URL = 'https://www.instagram.com/sousathais_nail/'
 
 const contactInfo = [
   {
     icon: Phone,
     label: 'WhatsApp',
-    value: '(62) 9407-6948',
+    value: '(62) 99407-6948',
     href: `https://wa.me/${WHATSAPP_NUMBER}`,
   },
   {

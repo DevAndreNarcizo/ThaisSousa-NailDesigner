@@ -4,7 +4,7 @@ import { ArrowRight, Sparkles } from 'lucide-react'
 
 const HERO_IMAGE = '/assets/unha-inicio-1.jpeg'
 
-const WHATSAPP_NUMBER = '556294076948'
+const WHATSAPP_NUMBER = '5562994076948'
 const WHATSAPP_MESSAGE = 'Olá, Thais! Vim pelo seu site e gostaria de agendar um horário. 💅'
 
 const fadeUp = {

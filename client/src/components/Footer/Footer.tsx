@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import { Instagram } from 'lucide-react'
 
-const WHATSAPP_NUMBER = '556294076948'
+const WHATSAPP_NUMBER = '5562994076948'
 const INSTAGRAM_URL = 'https://www.instagram.com/sousathais_nail/'
 
 export default function Footer() {
@@ -83,7 +83,7 @@ export default function Footer() {
                   rel="noopener noreferrer"
                   className="hover:text-primary transition-colors duration-200"
                 >
-                  (62) 9407-6948
+                  (62) 99407-6948
                 </a>
               </li>
               <li>

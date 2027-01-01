@@ -3,7 +3,7 @@ import { Send, AlertCircle } from 'lucide-react'
 import { applyPhoneMask } from '../../hooks/usePhoneMask'
 import type { ContactFormData } from '../../types'
 
-const WHATSAPP_NUMBER = '556294076948'
+const WHATSAPP_NUMBER = '5562994076948'
 
 const SERVICES = [
   'Alongamento Molde F1 / Fibra de Vidro',
