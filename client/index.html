@@ -6,7 +6,7 @@
 <title>Thais Sousa, nail designer em Goiânia | Monte a sua unha e agende</title>
 <meta name="description" content="Alongamento em molde F1 ou fibra de vidro, blindagem e esmaltação em gel com Thais Sousa, em Goiânia. Monte a sua unha e agende pelo WhatsApp.">
 <meta name="theme-color" content="#F9EEF3">
-<link rel="preload" as="image" href="/assets/mao.webp">
+<link rel="preload" as="image" href="/assets/mao.webp" fetchpriority="high">
 <script>document.documentElement.className='js'</script>
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 <link rel="canonical" href="https://thaissousa.vercel.app/">
@@ -29,11 +29,16 @@
 @font-face{font-family:Lt;font-weight:400;font-display:swap;src:url(/assets/lato.woff2) format("woff2")}
 @font-face{font-family:Lt;font-weight:700;font-display:swap;src:url(/assets/latob.woff2) format("woff2")}
 @font-face{font-family:Cg;font-weight:600;font-style:italic;font-display:swap;src:url(/assets/corm.woff2) format("woff2")}
+/* reservas com a mesma largura das fontes: a troca não empurra a página */
+@font-face{font-family:PFr;font-weight:700;src:local("Georgia Bold"),local("Noto Serif Bold");size-adjust:88.6%;ascent-override:121.9%;descent-override:28.2%;line-gap-override:0%}
+@font-face{font-family:PFr;font-weight:700;font-style:italic;src:local("Georgia Bold Italic"),local("Noto Serif Bold Italic");size-adjust:86.4%;ascent-override:125%;descent-override:28.9%;line-gap-override:0%}
+@font-face{font-family:Ltr;font-weight:400;src:local("Arial"),local("Roboto");size-adjust:98.2%;ascent-override:100.8%;descent-override:21.4%;line-gap-override:0%}
+@font-face{font-family:Ltr;font-weight:700;src:local("Arial Bold"),local("Roboto Bold");size-adjust:93.1%;ascent-override:106.3%;descent-override:22.6%;line-gap-override:0%}
 :root{--fundo:#F9EEF3;--blush:#FFF0F5;--texto:#3D2030;--rosa:#E8457A;--rosa2:#C93368;--ameixa:#7C3263;--ameixa2:#5C2249;--escuro:#1C0F18;--topo:3.75rem}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{font:400 1rem/1.45 Lt,system-ui,sans-serif;color:var(--texto);background:var(--fundo);overflow-x:clip}
-h1,h2,h3{font-family:PF,Georgia,serif;line-height:1.08;font-weight:700;text-wrap:balance}
+body{font:400 1rem/1.45 Lt,Ltr,system-ui,sans-serif;color:var(--texto);background:var(--fundo);overflow-x:clip}
+h1,h2,h3{font-family:PF,PFr,Georgia,serif;line-height:1.08;font-weight:700;text-wrap:balance}
 h2{font-size:clamp(1.875rem,5vw,3.25rem)}
 em{color:var(--rosa2);font-style:italic}
 a{color:inherit}
@@ -42,10 +47,10 @@ img{display:block;max-width:100%;height:auto}
 .olho{font:600 italic 1.1875rem/1.2 Cg,Georgia,serif;color:var(--ameixa)}
 
 header{position:fixed;inset:0 0 auto;height:var(--topo);z-index:30;background:var(--fundo);display:flex;align-items:center;gap:0.625rem;padding:0 max(0.875rem,4vw)}
-.marca{font:700 italic 1.375rem/1 PF,Georgia,serif;text-decoration:none;margin-right:auto;min-height:2.75rem;display:flex;flex-direction:column;justify-content:center}
-.marca small{font:700 0.75rem/1.4 Lt,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--ameixa);font-style:normal}
+.marca{font:700 italic 1.375rem/1 PF,PFr,Georgia,serif;text-decoration:none;margin-right:auto;min-height:2.75rem;display:flex;flex-direction:column;justify-content:center}
+.marca small{font:700 0.75rem/1.4 Lt,Ltr,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--ameixa);font-style:normal}
 
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:0.625rem;min-height:3.25rem;padding:0.75rem 1.5rem;border-radius:6.1875rem;background:var(--rosa2);color:#fff;font:700 1.0625rem/1.2 Lt,sans-serif;text-decoration:none;border:0;box-shadow:0 0.5rem 1.375rem -0.625rem var(--rosa2);transition:transform .35s cubic-bezier(.3,2,.5,1),background .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:0.625rem;min-height:3.25rem;padding:0.75rem 1.5rem;border-radius:6.1875rem;background:var(--rosa2);color:#fff;font:700 1.0625rem/1.2 Lt,Ltr,sans-serif;text-decoration:none;border:0;box-shadow:0 0.5rem 1.375rem -0.625rem var(--rosa2);transition:transform .35s cubic-bezier(.3,2,.5,1),background .2s}
 .btn:hover{background:var(--ameixa);transform:translateY(-0.125rem)}
 .btn:active{transform:scale(.96)}
 .btn svg{width:1.3125rem;height:1.3125rem;fill:currentColor;flex:none}
@@ -64,19 +69,19 @@ h1{font-size:clamp(2rem,9.6vw,3rem)}
 .passo h2{font-size:clamp(1.6875rem,7.6vw,2.5rem)}
 .passo p{margin-top:0.25rem;font-size:0.9375rem}
 .passo .olho{margin:0}
-.js .passo{opacity:0;transform:translateY(1.625rem);visibility:hidden;transition:opacity .35s,transform .6s cubic-bezier(.3,1.6,.5,1),visibility .35s}
+.js .passo{opacity:0;transform:translateY(1.625rem);visibility:hidden;transition:opacity .25s,transform .4s cubic-bezier(.3,1.6,.5,1),visibility .25s}
 .js .passo.on{opacity:1;transform:none;visibility:visible}
 .visual{flex:1 1 0;min-height:11.25rem;width:100%;max-width:37.5rem;display:grid;grid-template-columns:minmax(0,1fr) clamp(3.875rem,21vw,10.625rem);grid-template-rows:minmax(0,1fr);gap:0.375rem;margin-top:0.5rem}
 .moldura{position:relative;margin:0.875rem 0.5rem 1rem 0.75rem;min-height:0}
 .quadro{position:absolute;inset:0;padding:0.5rem;border-radius:50% 50% 1.875rem 1.875rem/36% 36% 1.875rem 1.875rem;overflow:hidden;background:linear-gradient(145deg,#fff,#FF85B3 28%,#E8457A 50%,#7C3263 78%,#FFF0F5);box-shadow:0 1.875rem 2.75rem -1.375rem #5C2249aa,0 0.5rem 1.125rem -0.5rem #3D203066}
 .lustro{position:absolute;top:-20%;bottom:-20%;left:0;width:40%;background:linear-gradient(90deg,#fff0,#fff,#fff0);transform:translateX(-140%) rotate(14deg)}
-.janela{position:relative;width:100%;height:100%;overflow:hidden;border-radius:50% 50% 1.4375rem 1.4375rem/36% 36% 1.4375rem 1.4375rem;background:var(--escuro)}
+.janela{cursor:pointer;position:relative;width:100%;height:100%;overflow:hidden;border-radius:50% 50% 1.4375rem 1.4375rem/36% 36% 1.4375rem 1.4375rem;background:var(--escuro)}
 .ft{position:absolute;inset:0;overflow:hidden}
 .ft+.ft{visibility:hidden}
 .ft img{width:100%;height:100%;object-fit:cover}
 .escorre{position:absolute;inset:0;z-index:99;transform:translateY(-200%);pointer-events:none;color:var(--c,#E8457A)}
 .escorre svg{position:absolute;top:calc(100% - 0.5625rem);left:0;width:100%;height:3.625rem;fill:currentColor}
-.selo{position:absolute;left:50%;bottom:-0.8125rem;transform:translateX(-50%);white-space:nowrap;background:#fff;color:var(--ameixa2);font:700 0.8125rem/1 Lt,sans-serif;padding:0.5rem 0.8125rem;border-radius:6.1875rem;box-shadow:0 0.5rem 1.125rem -0.5rem var(--ameixa2)}
+.selo{position:absolute;left:50%;bottom:-0.8125rem;transform:translateX(-50%);white-space:nowrap;background:#fff;color:var(--ameixa2);font:700 0.8125rem/1 Lt,Ltr,sans-serif;padding:0.5rem 0.8125rem;border-radius:6.1875rem;box-shadow:0 0.5rem 1.125rem -0.5rem var(--ameixa2)}
 .halo{position:absolute;inset:-0.8125rem;overflow:hidden;pointer-events:none}
 .halo>div,.halo svg{position:absolute;inset:0;width:100%;height:100%}
 .halo path{fill:none;stroke:var(--c,#E8457A);stroke-width:1rem;stroke-linecap:round;vector-effect:non-scaling-stroke}
@@ -90,14 +95,15 @@ h1{font-size:clamp(2rem,9.6vw,3rem)}
 .acoes{display:flex;flex-direction:column;align-items:center}
 .acoes .btn{width:min(22.5rem,calc(100vw - 2.25rem))}
 .lk{display:inline-flex;align-items:center;min-height:2.75rem;font-weight:700;color:var(--ameixa);text-underline-offset:0.25rem}
-.pontos{display:flex;gap:0.375rem;justify-content:center;height:0.375rem;margin:0.3125rem 0}
-.pontos i{width:0.375rem;height:0.375rem;border-radius:0.5625rem;background:var(--ameixa);opacity:.25;transition:opacity .3s,transform .4s}
-.pontos i.on{opacity:1;transform:scale(1.5)}
+.pontos{display:flex;justify-content:center;align-items:center;height:2.75rem;flex:none}
+.pontos button{width:1.75rem;height:2.75rem;display:grid;place-items:center;border:0;background:none;color:var(--ameixa);cursor:pointer;touch-action:manipulation}
+.pontos .seta{width:2.75rem;font:700 1.75rem/1 Lt,Ltr,sans-serif}
+.pontos i{width:0.5rem;height:0.5rem;border-radius:0.5625rem;background:var(--ameixa);opacity:.3;transition:opacity .3s,transform .4s}
+.pontos [aria-current] i{opacity:1;transform:scale(1.5)}
 .gota,.pingo{position:absolute;z-index:-1;border-radius:50%;pointer-events:none;left:0;top:0}
 .gota{width:12.5rem;height:12.5rem;margin:-6.25rem;background:radial-gradient(circle,color-mix(in srgb,var(--c,#E8457A) 30%,transparent) 0,color-mix(in srgb,var(--c,#E8457A) 17%,transparent) 45%,transparent 70%);transform:scale(0)}
 .pingo{width:1.375rem;height:1.375rem;margin:-0.6875rem;background:var(--c,#E8457A);opacity:0;z-index:1}
-.js #cena{height:calc(100svh + 5 * 32svh)}
-.js .palco{position:sticky;top:0;height:100svh;min-height:0}
+.js .palco{height:100svh;min-height:0}
 html:not(.js) .palco .visual{flex:none;height:58svh;grid-template-columns:1fr}
 html:not(.js) .apoio,html:not(.js) .halo{display:none}
 
@@ -107,6 +113,16 @@ html:not(.js) .apoio,html:not(.js) .halo{display:none}
 .nat{fill:#F1C3BC}
 .brilho,.fosco,.cromo,.varre,.escudo,.vol{pointer-events:none}
 .cromo>rect{transform:translateX(var(--m,0))}
+.brilho,.cromo,.fosco,.escudo,.guia{transition:opacity .3s}
+/* o reflexo do cromado e as fitas acompanham a rolagem sem JavaScript */
+@keyframes refl{from{translate:-30px 0}to{translate:30px 0}}
+@keyframes fita{from{transform:translateX(0)}to{transform:translateX(min(0px,100vw - 100%))}}
+@supports (animation-timeline:view()){
+#monte{view-timeline-name:--nm}
+#monte.cromado .cromo>rect{animation:refl linear both;animation-timeline:--nm}
+.js .fita{animation:fita linear both;animation-timeline:view();animation-range:cover 15% cover 85%}
+.js .fita+.fita{animation-direction:reverse}}
+@supports not (animation-timeline:view()){.fita{width:auto!important;overflow-x:auto}}
 .borda{fill:none;stroke:#5C2249;stroke-opacity:.45;stroke-width:1.2}
 .guia{fill:none;stroke:var(--ameixa);stroke-width:2.5;stroke-dasharray:6 6}
 
@@ -130,7 +146,7 @@ legend{font-weight:700;font-size:0.75rem;letter-spacing:.1em;text-transform:uppe
 .cores{justify-content:space-between;flex-wrap:nowrap;gap:0.25rem}
 .cores .op span{width:2.875rem;height:2.875rem;min-height:0;padding:0;border:0.1875rem solid #fff;box-shadow:0 0 0 0.0938rem #7C326355;background:radial-gradient(circle at 32% 28%,#fffb 0 8%,transparent 26%),var(--k)}
 .cores .op input:checked+span{background:radial-gradient(circle at 32% 28%,#fffb 0 8%,transparent 26%),var(--k);box-shadow:0 0 0 0.1875rem var(--ameixa);transform:scale(1.1)}
-select{width:100%;min-height:3rem;border-radius:0.875rem;border:0.0938rem solid #7C326366;background:#fff;color:var(--texto);font:700 1rem Lt,sans-serif;padding:0 0.875rem}
+select{width:100%;min-height:3rem;border-radius:0.875rem;border:0.0938rem solid #7C326366;background:#fff;color:var(--texto);font:700 1rem Lt,Ltr,sans-serif;padding:0 0.875rem}
 .balao{background:#fff;border-radius:1.125rem 1.125rem 0.25rem 1.125rem;padding:0.75rem 1rem;box-shadow:0 0.625rem 1.625rem -1.125rem var(--ameixa2);font-size:1rem}
 .balao small{display:block;color:var(--ameixa);font-weight:700;font-size:0.75rem;margin-bottom:0.125rem}
 .nota{font-size:0.8125rem;color:var(--ameixa2);text-align:center}
@@ -156,7 +172,7 @@ html:not(.js) .textos{display:block}html:not(.js) .passo{margin-bottom:1.125rem}
 .fita img{width:100%;height:100%;object-fit:cover}
 .fita figcaption{position:absolute;left:0.75rem;bottom:0.75rem;background:var(--blush);color:var(--texto);font-weight:700;font-size:0.875rem;padding:0.375rem 0.75rem;border-radius:6.1875rem}
 .fita+.fita figcaption{bottom:auto;top:0.75rem}
-html:not(.js) .fita,html.parado .fita{width:auto;overflow-x:auto}
+html:not(.js) .fita,html.parado .fita{width:auto;overflow-x:auto;animation:none}
 
 /* ---------- quem é e comentários ---------- */
 .quem{display:grid;gap:1.375rem}
@@ -172,7 +188,7 @@ html:not(.js) .fita,html.parado .fita{width:auto;overflow-x:auto}
 .como{display:grid;gap:1.5rem;margin-top:1.375rem}
 .como ol{list-style:none;counter-reset:n;display:grid;gap:0.875rem}
 .como li{counter-increment:n;display:flex;gap:0.875rem;align-items:center}
-.como li::before{content:counter(n);width:2.75rem;height:3.25rem;flex:none;border-radius:1.375rem 1.375rem 0.625rem 0.625rem;background:linear-gradient(160deg,#FF85B3,var(--rosa) 45%,var(--ameixa));color:#fff;font:700 1.3125rem/3.25rem PF,serif;text-align:center;text-shadow:0 0.0625rem 0.1875rem #5C2249}
+.como li::before{content:counter(n);width:2.75rem;height:3.25rem;flex:none;border-radius:1.375rem 1.375rem 0.625rem 0.625rem;background:linear-gradient(160deg,#FF85B3,var(--rosa) 45%,var(--ameixa));color:#fff;font:700 1.3125rem/3.25rem PF,PFr,serif;text-align:center;text-shadow:0 0.0625rem 0.1875rem #5C2249}
 .local{background:#fff;border-radius:1.5rem;padding:1.375rem;display:grid;gap:0.5rem;justify-items:start}
 .local address{font-style:normal}
 .mapa-real{display:block;width:100%;height:clamp(260px,42vh,420px);border:0;background:#e5e3df}
@@ -190,7 +206,7 @@ footer a{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 0.5
 @media (min-aspect-ratio:1/1) and (min-width:560px){
 .palco{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);grid-template-rows:1fr auto auto auto 1fr;column-gap:3vw;text-align:left}
 .textos{grid-area:2/1;justify-self:start}
-.pontos{grid-area:3/1;justify-content:flex-start;margin:1.125rem 0}
+.pontos{grid-area:3/1;justify-content:flex-start;margin:0.5rem 0 0.5rem -0.875rem}
 .acoes{grid-area:4/1;align-items:flex-start;justify-self:start}
 .acoes .btn{width:auto}
 .palco .visual{grid-area:1/2/6/3;height:auto;align-self:stretch;min-height:0;max-width:56.25rem;margin:0;grid-template-columns:minmax(0,1fr) minmax(6.875rem,14.375rem);gap:2vw}
@@ -215,7 +231,7 @@ h1{font-size:1.875rem}.passo h2{font-size:1.5625rem}.passo p{font-size:0.875rem;
 .acoes .btn{min-height:2.875rem}.acoes .lk{display:none}.visual{min-height:8.125rem}.selo{font-size:0.75rem;padding:0.375rem 0.625rem}
 .vitrine{height:9.375rem;min-height:0}
 }
-@media (max-height:600px) and (min-aspect-ratio:1/1){h1{font-size:2.125rem}.pontos{margin:0.5rem 0}.vitrine{height:calc(100svh - 7.5rem)}.painel{gap:0.5rem}}
+@media (max-height:600px) and (min-aspect-ratio:1/1){h1{font-size:2.125rem}.pontos{margin:0 0 0 -0.875rem}.vitrine{height:calc(100svh - 7.5rem)}.painel{gap:0.5rem}}
 /* celular: a vitrine acompanha as opções */
 @media (max-aspect-ratio:1/1) and (min-height:600px){.vitrine{position:sticky;top:var(--topo);z-index:5}}
 
@@ -223,13 +239,8 @@ h1{font-size:1.875rem}.passo h2{font-size:1.5625rem}.passo p{font-size:0.875rem;
 
 /* ---------- parado ---------- */
 .parado *,.parado *::before{transition:none!important}
-.parado #cena{height:auto}
-.parado .palco{position:relative;height:auto;min-height:100svh}
-.parado .textos{display:block}
-.parado .passo{opacity:1;transform:none;visibility:visible;margin-bottom:1.375rem}
-.parado .palco .visual{flex:none;height:56svh}
-.parado .pontos,.parado .gota,.parado .pingo{display:none}
-@media (min-aspect-ratio:1/1) and (min-width:560px){.parado .palco .visual{height:80svh;align-self:start;position:sticky;top:var(--topo)}.parado .textos{margin-top:8vh}}
+.parado .gota,.parado .pingo{display:none}
+.parado *{animation:none!important;transition:none!important}
 
 /* ---------- telas grandes: tudo escala pela largura e pela altura ---------- */
 @media (min-width:1441px){html{font-size:max(16px,min(1.111vw,2vh))}}
@@ -238,7 +249,7 @@ h1{font-size:1.875rem}.passo h2{font-size:1.5625rem}.passo p{font-size:0.875rem;
 /* celular deitado: o botão vai para a barra, nada flutua por cima do texto */
 @media (orientation:landscape) and (max-height:500px){.fixo{display:none}header .btn{display:inline-flex;min-height:2.75rem}}
 /* celular pequeno: menos altura */
-@media (max-width:340px){.js #cena{height:calc(100svh + 5 * 25svh)}section.bl{padding:1.75rem 1rem}#fotos{padding:1.75rem 0}.fita figure{width:60vw}.retrato{width:13rem}.coments li{padding:.4rem .7rem;font-size:.9rem}#fim{padding:2rem 1rem}}
+@media (max-width:340px){section.bl{padding:1.75rem 1rem}#fotos{padding:1.75rem 0}.fita figure{width:60vw}.retrato{width:13rem}.coments li{padding:.4rem .7rem;font-size:.9rem}#fim{padding:2rem 1rem}}
 /* ajustes da revisão: a coluna das unhas soltas não espreme a foto; o leque acompanha as opções */
 .halo{visibility:hidden}/* só guia o pincel da abertura; o traço duplicava a moldura, torto, no modo parado */
 @media (min-aspect-ratio:1/1) and (min-width:560px){.palco .visual{grid-template-columns:minmax(0,1fr) clamp(4rem,13vw,14.375rem)}.vitrine{position:sticky;top:var(--topo);align-self:start}}
@@ -257,8 +268,9 @@ h1{font-size:1.875rem}.passo h2{font-size:1.5625rem}.passo p{font-size:0.875rem;
 @media (min-aspect-ratio:1/1) and (min-width:560px){.fita figure{height:min(38vw,70svh)!important}}
 .cores{gap:0}
 .cores .op span{width:clamp(2.5rem,11.5vw,2.875rem);height:clamp(2.5rem,11.5vw,2.875rem)}
-.cores .op .nahora,.cores .op input:checked+.nahora{background:#E6D2CC;border:.125rem dashed var(--ameixa);color:var(--ameixa2);font:700 1.125rem/1 Lt,sans-serif}
+.cores .op .nahora,.cores .op input:checked+.nahora{background:#E6D2CC;border:.125rem dashed var(--ameixa);color:var(--ameixa2);font:700 1.125rem/1 Lt,Ltr,sans-serif}
 legend small{text-transform:none;letter-spacing:0;font-weight:400}
+@media (orientation:landscape) and (max-height:500px){.cores{flex-wrap:wrap}}
 @media (max-width:899px) and (orientation:portrait){header{justify-content:center}.marca{margin-right:0;align-items:center}}
 </style>
 </head>
@@ -283,7 +295,7 @@ legend small{text-transform:none;letter-spacing:0;font-weight:400}
    <path d="M-6 85C24 67 46 101 72 81S100 65 108 71" stroke="#fff" stroke-opacity=".6" stroke-width="12" vector-effect="non-scaling-stroke"/>
   </svg>
   <div class="gota"></div><div class="pingo"></div>
-  <div class="textos">
+  <div class="textos" aria-live="polite">
     <div class="passo on"><p class="olho">Nail designer em Goiânia</p><h1>Unhas que <em>contam</em> a sua história</h1></div>
     <div class="passo"><p class="olho">1. Alongamento</p><h2>Molde F1 ou <em>Fibra de Vidro</em></h2><p>Formato e comprimento, com resultado natural.</p></div>
     <div class="passo"><p class="olho">2. Blindagem e cor em gel</p><h2>Protege e <em>ganha cor</em></h2><p>Reforço em gel e esmaltação de longa duração.</p></div>
@@ -296,11 +308,11 @@ legend small{text-transform:none;letter-spacing:0;font-weight:400}
      <i class="lustro"></i>
      <div class="janela">
       <div class="ft"><img src="/assets/mao.webp" width="825" height="793" fetchpriority="high" alt="Mão com unhas amendoadas rosadas cromadas, trabalho da Thais" data-u=".2 .58 .46 .8"></div>
-      <div class="ft"><img src="/assets/f1.webp" width="900" height="972" alt="Alongamento no molde F1, unhas amendoadas rosa claro" data-u=".21 .78 .17 .66"></div>
-      <div class="ft"><img src="/assets/fibra.webp" width="900" height="891" alt="Alongamento na fibra de vidro, unhas quadradas rosa e branco" data-u=".22 .73 .19 .73"></div>
-      <div class="ft"><img src="/assets/cromado.webp" width="900" height="1120" alt="Unhas amendoadas rosa cromado" data-u=".23 .68 .05 .82"></div>
-      <div class="ft"><img src="/assets/glitter.webp" width="800" height="1024" alt="Unhas stiletto rosa com pontas de glitter" data-u=".2 .95 .31 .7"></div>
-      <div class="ft"><img src="/assets/nude.webp" width="691" height="844" alt="Unhas nude com traço dourado" data-u=".3 .83 .21 .85"></div>
+      <div class="ft"><img src="/assets/f1.webp" decoding="async" fetchpriority="low" width="900" height="972" alt="Alongamento no molde F1, unhas amendoadas rosa claro" data-u=".21 .78 .17 .66"></div>
+      <div class="ft"><img src="/assets/fibra.webp" decoding="async" fetchpriority="low" width="900" height="891" alt="Alongamento na fibra de vidro, unhas quadradas rosa e branco" data-u=".22 .73 .19 .73"></div>
+      <div class="ft"><img src="/assets/cromado.webp" decoding="async" fetchpriority="low" width="900" height="1120" alt="Unhas amendoadas rosa cromado" data-u=".23 .68 .05 .82"></div>
+      <div class="ft"><img src="/assets/glitter.webp" decoding="async" fetchpriority="low" width="800" height="1024" alt="Unhas stiletto rosa com pontas de glitter" data-u=".2 .95 .31 .7"></div>
+      <div class="ft"><img src="/assets/nude.webp" decoding="async" fetchpriority="low" width="691" height="844" alt="Unhas nude com traço dourado" data-u=".3 .83 .21 .85"></div>
       <div class="escorre" aria-hidden="true"><svg viewBox="0 0 100 58" preserveAspectRatio="none"><path d="M0 0H100V16C95 16 96 42 91 42S88 14 80 14S76 26 70 26S66 12 56 13S52 56 46 56S42 18 36 17S31 34 25 34S22 12 14 13S9 46 5 46S3 20 0 18Z"/></svg></div>
      </div>
     </figure>
@@ -309,7 +321,7 @@ legend small{text-transform:none;letter-spacing:0;font-weight:400}
    </div>
    <div class="apoio" id="leque1" aria-hidden="true"></div>
   </div>
-  <div class="pontos" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+  <div class="pontos so-js" role="group" aria-label="Escolher o trabalho"></div>
   <div class="acoes">
     <a class="btn zap" data-msg href="https://wa.me/5562994076948?text=Oi%2C%20Thais!%20Vim%20pelo%20seu%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio."><svg aria-hidden="true"><use href="#zap"/></svg>Agendar no WhatsApp</a>
     <a class="lk" href="#monte">Montar a minha unha</a>
@@ -367,21 +379,21 @@ legend small{text-transform:none;letter-spacing:0;font-weight:400}
   <p class="olho">Trabalhos da Thais</p>
   <h2 id="h-fotos">Cada unha, uma história</h2>
   <div class="fita">
-   <figure style="aspect-ratio:900/1120"><img src="/assets/cromado.webp" width="900" height="1120" loading="lazy" alt="Unhas amendoadas rosa cromado"><figcaption>Rosa cromado</figcaption></figure>
-   <figure style="aspect-ratio:900/891"><img src="/assets/fibra.webp" width="900" height="891" loading="lazy" alt="Alongamento natural na fibra, unhas quadradas rosa e branco"><figcaption>Fibra de vidro</figcaption></figure>
-   <figure style="aspect-ratio:800/1024"><img src="/assets/glitter.webp" width="800" height="1024" loading="lazy" alt="Unhas stiletto com pontas de glitter"><figcaption>Stiletto com glitter</figcaption></figure>
-   <figure style="aspect-ratio:1000/959"><img src="/assets/anel.webp" width="1000" height="959" loading="lazy" alt="Mão com unhas amendoadas rosadas cromadas"><figcaption>Amendoada</figcaption></figure>
+   <figure style="aspect-ratio:900/1120"><img src="/assets/cromado.webp" width="900" height="1120" loading="lazy" decoding="async" alt="Unhas amendoadas rosa cromado"><figcaption>Rosa cromado</figcaption></figure>
+   <figure style="aspect-ratio:900/891"><img src="/assets/fibra.webp" width="900" height="891" loading="lazy" decoding="async" alt="Alongamento natural na fibra, unhas quadradas rosa e branco"><figcaption>Fibra de vidro</figcaption></figure>
+   <figure style="aspect-ratio:800/1024"><img src="/assets/glitter.webp" width="800" height="1024" loading="lazy" decoding="async" alt="Unhas stiletto com pontas de glitter"><figcaption>Stiletto com glitter</figcaption></figure>
+   <figure style="aspect-ratio:1000/959"><img src="/assets/anel.webp" width="1000" height="959" loading="lazy" decoding="async" alt="Mão com unhas amendoadas rosadas cromadas"><figcaption>Amendoada</figcaption></figure>
   </div>
   <div class="fita">
-   <figure style="aspect-ratio:800/981"><img src="/assets/nude.webp" width="800" height="981" loading="lazy" alt="Unhas nude com traço decorativo"><figcaption>Nude decorado</figcaption></figure>
-   <figure style="aspect-ratio:900/972"><img src="/assets/f1.webp" width="900" height="972" loading="lazy" alt="Alongamento natural no molde F1, unhas amendoadas rosa claro"><figcaption>Molde F1</figcaption></figure>
-   <figure style="aspect-ratio:750/995"><img src="/assets/cinza.webp" width="750" height="995" loading="lazy" alt="Unhas cinza claro segurando um frasco de esmalte"><figcaption>Cinza em gel</figcaption></figure>
+   <figure style="aspect-ratio:800/981"><img src="/assets/nude.webp" width="800" height="981" loading="lazy" decoding="async" alt="Unhas nude com traço decorativo"><figcaption>Nude decorado</figcaption></figure>
+   <figure style="aspect-ratio:900/972"><img src="/assets/f1.webp" width="900" height="972" loading="lazy" decoding="async" alt="Alongamento natural no molde F1, unhas amendoadas rosa claro"><figcaption>Molde F1</figcaption></figure>
+   <figure style="aspect-ratio:750/995"><img src="/assets/cinza.webp" width="750" height="995" loading="lazy" decoding="async" alt="Unhas cinza claro segurando um frasco de esmalte"><figcaption>Cinza em gel</figcaption></figure>
   </div>
 </section>
 
 <section class="bl" id="quem" aria-labelledby="h-quem">
  <div class="miolo quem">
-  <div class="retrato"><img src="/assets/thais.webp" width="800" height="936" loading="lazy" alt="Thais Sousa sorrindo, com estante de esmaltes ao fundo"></div>
+  <div class="retrato"><img src="/assets/thais.webp" width="800" height="936" loading="lazy" decoding="async" alt="Thais Sousa sorrindo, com estante de esmaltes ao fundo"></div>
   <div>
    <p class="olho">Quem vai cuidar das suas mãos</p>
    <h2 id="h-quem">Oi, eu sou a <em>Thais</em></h2>
@@ -418,19 +430,18 @@ legend small{text-transform:none;letter-spacing:0;font-weight:400}
 <footer>© 2026 Thais Sousa · <a href="https://narcizotech.com.br" target="_blank" rel="noopener">Desenvolvido por Narcizo Tech</a></footer>
 <a class="btn zap fixo" data-msg href="https://wa.me/5562994076948?text=Oi%2C%20Thais!%20Vim%20pelo%20seu%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio."><svg aria-hidden="true"><use href="#zap"/></svg>Agendar no WhatsApp</a>
 
-<script src="/assets/gsap.min.js"></script>
-<script src="/assets/ScrollTrigger.min.js"></script>
 <script>
 (()=>{
 const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)],H=document.documentElement;
 const zapURL=t=>'https://wa.me/5562994076948?text='+encodeURIComponent(t);
 $$('[data-s]').forEach(a=>{a.href=zapURL('Oi, Thais! Quero agendar: '+a.dataset.s+'.');a.target='_blank';a.rel='noopener'});
 $$('.zap').forEach(a=>{a.target='_blank';a.rel='noopener'});
-if(!window.gsap){H.className='';window.__pronta=true;return}
-gsap.registerPlugin(ScrollTrigger);ScrollTrigger.config({ignoreMobileResize:true});
-
-let mover=!matchMedia('(prefers-reduced-motion: reduce)').matches;
-const D=s=>mover?s:0;
+const mover=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+H.classList.toggle('parado',!mover);
+// animação nativa: a anterior do mesmo elemento é interrompida; o estado final fica no estilo
+const para=(...els)=>els.forEach(e=>e.a&&e.a.cancel());
+const an=(el,k,o)=>{para(el);return el.a=mover?el.animate(k,{duration:400,fill:'backwards',...o}):null};
+const MOLA='cubic-bezier(.3,2,.5,1)',VAI='cubic-bezier(.45,0,.55,1)';
 
 /* ---- tips em gel ---- */
 // sx,sy = ombro; a,b e c,d = pontos de controle da ponta (x em meia largura, y em comprimento)
@@ -479,31 +490,35 @@ function Leque(el,tipo){
    u.b2.setAttribute('d',`M${W*.56} -22C${W*.72} ${-L*.3} ${W*.62} ${-L*.46} ${W*.46} ${-L*.56}C${W*.52} ${-L*.38} ${W*.5} ${-L*.24} ${W*.46} -22Z`);
    u.guia.setAttribute('d',caminho(150*u.k,S));u.guia.setAttribute('opacity',S.guia);
    tinta(u)})}
- function tinta(u){const L=S.comp*u.k;u.y=-(L+24)+u.p*(L+52);u.nova.setAttribute('transform',`translate(0 ${u.y})`);u.pincel.setAttribute('transform',`translate(0 ${Math.min(u.y,-6)})`)}
+ const alto=(u,p)=>-(S.comp*u.k+24)+p*(S.comp*u.k+52),ty=y=>`translateY(${y}px)`;
+ function tinta(u){const y=alto(u,u.p);u.nova.style.transform=ty(y);u.pincel.style.transform=ty(Math.min(y,-6))}
  const fosca=()=>!S.nua&&S.acab==='fosco';
  const api={S,
-  forma(n,comp,dur=1.1){gsap.to(S,{...F[n],comp:comp??S.comp,duration:D(dur),ease:'elastic.out(1,.55)',onUpdate:desenha,overwrite:'auto'});
-   if(mover)U.forEach(u=>{const o={s:.9};gsap.to(o,{s:1,duration:.8,delay:u.i*.05,ease:'elastic.out(1.2,.4)',onUpdate:()=>u.g.setAttribute('transform',`scale(${o.s})`)})})},
+  forma(n,comp){Object.assign(S,F[n],{comp:comp??S.comp});desenha();
+   U.forEach(u=>an(u.g,[{transform:'scale(.9)'},{transform:'scale(1)'}],{delay:u.i*15,duration:340,easing:MOLA}))},
   // pinta uma unha de cada vez; cor nula = unha natural
-  pinta(cor,{dur=.45,passo=.12,pincel=true,espera=0}={}){S.nua=!cor;
-   U.forEach(u=>{gsap.killTweensOf(u);u.velha.style.fill=u.p>.6&&u.cor?u.cor:'transparent';u.cor=cor;
-    if(!cor){u.nova.style.fill=u.velha.style.fill='transparent';u.p=0;u.pincel.setAttribute('opacity',0);tinta(u);return}
-    u.nova.style.fill=u.cerda.style.fill=cor;u.p=0;tinta(u);
-    if(!mover){u.p=1;tinta(u);return}
-    gsap.to(u,{p:1,duration:dur,delay:espera+u.i*passo,ease:'power1.inOut',onStart:()=>pincel&&u.pincel.setAttribute('opacity',1),onUpdate:()=>tinta(u),onComplete:()=>{u.pincel.setAttribute('opacity',0);u.i===U.length-1&&api.varre()}})});
+  pinta(cor,{dur=280,passo=30,pincel=true,espera=0}={}){S.nua=!cor;
+   U.forEach(u=>{para(u.nova,u.pincel);u.velha.style.fill=u.cor||'transparent';u.cor=cor;u.p=cor?1:0;
+    if(!cor){u.nova.style.fill=u.velha.style.fill='transparent';tinta(u);return}
+    u.nova.style.fill=u.cerda.style.fill=cor;tinta(u);
+    if(!mover||!dur)return;
+    const o={duration:dur,delay:espera+u.i*passo,easing:VAI},y0=alto(u,0),y1=alto(u,1);
+    const a=u.nova.a=u.nova.animate([{transform:ty(y0)},{transform:ty(y1)}],{fill:'backwards',...o});
+    if(pincel)u.pincel.a=u.pincel.animate([{transform:ty(Math.min(y0,-6)),opacity:1},{transform:ty(Math.min(y1,-6)),opacity:1}],o);
+    if(u.i===U.length-1)a.onfinish=api.varre});
    api.acab(S.acab)},
-  acab(a){S.acab=a;U.forEach(u=>{gsap.to(u.brilho,{opacity:fosca()?0:S.nua?.6:1,duration:D(.3)});gsap.to(u.cromo,{opacity:!S.nua&&a==='cromado'?1:0,duration:D(.5),delay:D(u.i*.05)});gsap.to(u.fosco,{opacity:fosca()?.2:0,duration:D(.4)})});if(a!=='fosco'&&!S.nua)api.varre()},
-  varre(){if(!mover)return;U.forEach(u=>gsap.fromTo(u.varre,{attr:{x:-90},opacity:1},{attr:{x:70},opacity:1,duration:.8,delay:u.i*.09,ease:'power2.inOut',overwrite:true,onComplete:()=>gsap.set(u.varre,{opacity:0})}))},
-  blinda(on){U.forEach(u=>{gsap.killTweensOf(u.escudo);if(!on){gsap.set(u.escudo,{opacity:0});return}
-    gsap.fromTo(u.escudo,{y:-190,opacity:.7},{y:0,opacity:.22,duration:D(.9),delay:D(u.i*.1),ease:'power2.out'})});if(on)api.varre()},
-  guia(v){gsap.to(S,{guia:v,duration:D(.3),onUpdate:desenha})},
+  acab(a){S.acab=a;U.forEach(u=>{u.brilho.style.opacity=fosca()?0:S.nua?.6:1;u.cromo.style.opacity=!S.nua&&a==='cromado'?1:0;u.fosco.style.opacity=fosca()?.2:0});if(a!=='fosco'&&!S.nua)api.varre()},
+  varre(){U.forEach(u=>an(u.varre,[{transform:'translateX(-68px)',opacity:1},{transform:'translateX(92px)',opacity:1}],{delay:u.i*25,duration:300,easing:VAI,fill:'none'}))},
+  blinda(on){U.forEach(u=>{u.escudo.style.opacity=on?.22:0;para(u.escudo);
+    if(on)an(u.escudo,[{transform:'translateY(-190px)',opacity:.7},{transform:'translateY(0)',opacity:.22}],{delay:u.i*25,duration:340,easing:'ease-out'})});if(on)api.varre()},
+  guia(v){S.guia=v;U.forEach(u=>u.guia.setAttribute('opacity',v))},
   desenha};
  desenha();U.forEach(u=>{u.nova.style.fill=u.cerda.style.fill=S.cor});
  return api;
 }
 
-/* ---- cena presa ao scroll: foto real por passo ---- */
-const palco=$('.palco'),gota=$('.gota'),pingo=$('.pingo'),passos=$$('.passo'),pontos=$$('.pontos i');
+/* ---- cena: uma tela; o trabalho troca por toque ---- */
+const palco=$('.palco'),gota=$('.gota'),pingo=$('.pingo'),passos=$$('.passo'),barra=$('.pontos');
 const fts=$$('.ft'),escorre=$('.escorre'),selo=$('.selo'),lustro=$('.lustro');
 const A=Leque($('#leque1'),APOIO);
 const esc={formato:'amendoada',cor:'rosa',k:'#E8457A',acab:'brilhante',servico:'Esmaltação em Gel'};
@@ -516,53 +531,55 @@ const Q=[
  [3,'Stiletto com glitter','stiletto',150,'#FF85B3','cromado','#7C3263'],
  [3,'Nude com traço dourado','quadrada',136,'#D69A86','fosco','#D69A86']];
 let atual=0,z=1;
-function espalha(k,espera=0){
- H.style.setProperty('--c',k);
+function espalha(k,espera=0,quieto=!mover){
+ palco.style.setProperty('--c',k);
  const p=palco.getBoundingClientRect(),l=$('.moldura').getBoundingClientRect(),x=l.left-p.left+l.width/2,y=l.top-p.top+l.height*.5,s=Math.hypot(p.width,p.height)/80;
- gsap.killTweensOf([gota,pingo]);
- gsap.set(gota,{x,y,scale:mover?0:s});
- if(!mover)return;
- gsap.timeline({delay:espera}).set(pingo,{x:x+l.width*.5,y:y-l.height*.42,opacity:1,scale:1})
-  .to(pingo,{y:y+l.height*.42,duration:.5,ease:'power2.in'}).to(pingo,{scale:3,opacity:0,duration:.25})
-  .to(gota,{scale:s,duration:1.3,ease:'power3.out'},'-=.5');
+ const em=(a,b,e)=>`translate(${a}px,${b}px) scale(${e})`;
+ gota.style.transform=em(x,y,s);
+ if(quieto)return;
+ const px=x+l.width*.5,y0=y-l.height*.42,y1=y+l.height*.42;
+ an(pingo,[{transform:em(px,y0,1),opacity:1},{transform:em(px,y1,1),opacity:1,offset:.65},{transform:em(px,y1,3),opacity:0}],{delay:espera,easing:'ease-in',fill:'none'});
+ an(gota,[{transform:em(x,y,0)},{transform:em(x,y,s)}],{delay:espera+100,easing:'ease-out'});
 }
-function brilha(){if(mover)gsap.fromTo(lustro,{xPercent:-140,rotate:14},{xPercent:360,rotate:14,duration:1.1,ease:'power2.inOut',overwrite:true})}
+const brilha=(espera=0)=>an(lustro,[{transform:'translateX(-140%) rotate(14deg)'},{transform:'translateX(360%) rotate(14deg)'}],{delay:espera,easing:VAI,fill:'none'});
 function troca(i,de){
  const f=fts[i],ant=fts[de],img=f.firstElementChild;
- gsap.killTweensOf([...fts,...fts.map(e=>e.firstElementChild),escorre]);
+ para(...fts,...fts.map(e=>e.firstElementChild),escorre);
  fts.forEach(e=>{if(e!==f&&e!==ant)e.style.visibility='hidden'});
- gsap.set([ant,ant.firstElementChild],{yPercent:0});
  ant.style.visibility=f.style.visibility='visible';f.style.zIndex=++z;
  selo.textContent=Q[i][1];
- if(!mover){gsap.set([f,img],{yPercent:0});ant!==f&&(ant.style.visibility='hidden');return}
- gsap.fromTo(f,{yPercent:-100},{yPercent:0,duration:.8,ease:'power2.inOut'});
- gsap.fromTo(img,{yPercent:100},{yPercent:0,duration:.8,ease:'power2.inOut'});
- gsap.fromTo(escorre,{yPercent:-100},{yPercent:14,duration:.91,ease:'power2.inOut'});
- gsap.fromTo(selo,{scale:.7},{scale:1,duration:.7,ease:'elastic.out(1.2,.5)'});
+ if(!mover){ant.style.visibility='hidden';return}
+ const o={easing:VAI};
+ an(f,[{transform:'translateY(-100%)'},{transform:'none'}],o);
+ an(img,[{transform:'translateY(100%)'},{transform:'none'}],o);
+ an(escorre,[{transform:'translateY(-100%)'},{transform:'translateY(14%)'}],{...o,fill:'none'});
+ an(selo,[{scale:.7},{scale:1}],{easing:MOLA});
  brilha();
 }
 function cena(n){
  if(n===atual)return;const de=atual;atual=n;
  const [passo,,forma,comp,cor,ac,escorrido]=Q[n];
- passos.forEach((e,i)=>e.classList.toggle('on',i===passo));pontos.forEach((e,i)=>e.classList.toggle('on',i===passo));
- espalha(escorrido,.35);troca(n,de);
+ passos.forEach((e,i)=>e.classList.toggle('on',i===passo));
+ $$('.pt',barra).forEach((b,i)=>i===n?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'));
+ espalha(escorrido);troca(n,de);
  A.blinda(n===3);A.guia(n===1?.9:0);A.S.acab=ac;
- A.forma(forma,comp,n===1?1.6:1.1);A.pinta(cor,{espera:n===3?.5:0});
+ A.forma(forma,comp);A.pinta(cor);
 }
-const progresso=p=>cena(Math.max(0,Math.min(5,Math.round(p*5))));
+const botao=(classe,rotulo,dentro,ir)=>{const b=document.createElement('button');b.type='button';b.className=classe;b.setAttribute('aria-label',rotulo);b.innerHTML=dentro;b.onclick=()=>cena(ir());barra.append(b);return b};
+botao('seta','Trabalho anterior','‹',()=>(atual+Q.length-1)%Q.length);
+Q.forEach((q,i)=>botao('pt',q[1],'<i></i>',()=>i));
+botao('seta','Próximo trabalho','›',()=>(atual+1)%Q.length);
+$$('.pt',barra)[0].setAttribute('aria-current','true');
+$('.janela').addEventListener('click',()=>cena((atual+1)%Q.length));
 
 /* ---- abertura: a moldura entra com mola e o pincel contorna o arco ---- */
 function abertura(){
- const halo=$('.halo'),h1=halo.firstElementChild,h2=h1.firstElementChild,pin=$('.pincelao'),path=$('.halo path'),o={t:0};
- gsap.from('.moldura',{y:46,scale:.88,rotate:-4,duration:1.2,ease:'elastic.out(1,.6)'});
- gsap.fromTo(h1,{xPercent:-100},{xPercent:0,duration:1.3,delay:.25,ease:'power1.inOut'});
- gsap.fromTo(h2,{xPercent:100},{xPercent:0,duration:1.3,delay:.25,ease:'power1.inOut'});
- gsap.to(o,{t:1,duration:1.3,delay:.25,ease:'power1.inOut',onStart:()=>gsap.set(pin,{opacity:1}),onUpdate:()=>{
-   // o pincel acompanha a borda da cortina que revela o arco
-   const len=path.getTotalLength(),alvo=o.t*100;let lo=0,hi=len;for(let i=0;i<12;i++){const m=(lo+hi)/2;path.getPointAtLength(m).x<alvo?lo=m:hi=m}
-   const q=path.getPointAtLength(lo);gsap.set(pin,{x:q.x/100*halo.offsetWidth+halo.offsetLeft,y:q.y/100*halo.offsetHeight+halo.offsetTop,rotate:(q.x-50)*.8})},
-  onComplete:()=>gsap.to(pin,{opacity:0,y:'-=30',duration:.35})});
- gsap.delayedCall(1.1,brilha);
+ const halo=$('.halo'),pin=$('.pincelao'),path=$('.halo path'),len=path.getTotalLength();
+ an($('.moldura'),[{transform:'translateY(46px) scale(.88) rotate(-4deg)'},{transform:'none'}],{duration:400,easing:MOLA});
+ const w=halo.offsetWidth,h=halo.offsetHeight,x0=halo.offsetLeft,y0=halo.offsetTop;
+ const k=Array.from({length:13},(_,n)=>{const q=path.getPointAtLength(len*n/12);return{transform:`translate(${q.x/100*w+x0}px,${q.y/100*h+y0}px) rotate(${(q.x-50)*.8}deg)`,opacity:n<12?1:0}});
+ pin.animate(k,{duration:900,delay:150,easing:VAI});
+ brilha(700);
 }
 
 
@@ -584,9 +601,10 @@ function monta(e){
  $('#msg').textContent=m;enviar.href=zapURL(m);
  if(!mudou)return;
  $$('[data-msg]').forEach(a=>a.href=zapURL(m));
- if(mover)gsap.fromTo('.balao',{scale:.95},{scale:1,duration:.6,ease:'elastic.out(1.2,.45)'});
+ an($('.balao'),[{scale:.95},{scale:1}],{easing:MOLA});
+ $('#monte').classList.toggle('cromado',esc.acab==='cromado');
  if(mudou==='formato')B.forma(esc.formato,esc.formato==='quadrada'?132:150);
- if(mudou==='cor'){B.S.acab=esc.acab;B.pinta(esc.k,{dur:.35,passo:.07,pincel:true})}
+ if(mudou==='cor'){B.S.acab=esc.acab;B.pinta(esc.k)}
  if(mudou==='acab')B.acab(esc.acab);
  if(mudou==='servico'){B.forma(esc.formato,/Alongamento|Manutenção/.test(esc.servico)?150:/Gel$/.test(esc.servico)&&!/Banho/.test(esc.servico)?135:108);B.blinda(/Blindagem|Banho/.test(esc.servico))}
 }
@@ -597,37 +615,19 @@ const fixo=$('.fixo'),vistos=new Set(),io=new IntersectionObserver(es=>{es.forEa
 $$('main .zap, #servicos .servs, .painel').forEach(a=>io.observe(a));
 const leg=new IntersectionObserver(es=>es.forEach(e=>e.target.style.opacity=e.intersectionRatio>.99?1:0),{threshold:[0,.99,1]});
 $$('.fita figcaption').forEach(f=>leg.observe(f));
-let ctx;
-function liga(){
- H.classList.toggle('parado',!mover);
- ctx&&ctx.revert();ctx=null;
- const volta=()=>{if(atual)troca(0,atual);atual=0;passos.forEach((e,i)=>e.classList.toggle('on',!mover||i===0));pontos.forEach((e,i)=>e.classList.toggle('on',i===0));
-  gsap.killTweensOf(A.S);Object.assign(A.S,F.amendoada,{comp:150,guia:0,acab:'brilhante'});A.desenha();A.blinda(false);A.pinta('#E8457A')};
- if(!mover){volta();gsap.set('.pincelao',{opacity:0});gsap.set(['.moldura','.halo>div','.halo>div>div'],{clearProps:'all'});espalha('#E8457A');return}
- volta();
- ctx=gsap.context(()=>{
-  ScrollTrigger.create({trigger:'#cena',start:'top top',end:'bottom top+=60',onToggle:s=>H.classList.toggle('tom',s.isActive)});
-  ScrollTrigger.create({trigger:'#cena',start:'top top',end:'bottom bottom',onUpdate:s=>progresso(s.progress),onRefresh:s=>progresso(s.progress)});
-  $$('.apoio,.vitrine').forEach(v=>gsap.fromTo(v,{'--m':'-30px'},{'--m':'30px',ease:'none',scrollTrigger:{trigger:v.closest('section'),start:'top top',end:'bottom top',scrub:true}}));
-  $$('.fita').forEach((f,i)=>{const sobra=()=>Math.max(0,f.scrollWidth-H.clientWidth);
-   gsap.fromTo(f,{x:()=>i?-sobra():0},{x:()=>i?0:-sobra(),ease:'none',scrollTrigger:{trigger:f,start:'top 85%',end:'bottom 15%',scrub:.4,invalidateOnRefresh:true}})});
-  [['.servs li','#servicos .servs'],['.coments li','.coments'],['.como li','.como ol']].forEach(([s,t])=>
-   gsap.from(s,{y:34,scale:.92,opacity:0,duration:.7,ease:'back.out(2)',stagger:.08,scrollTrigger:{trigger:t,start:'top 90%',once:true}}));
-  gsap.from('.retrato',{y:60,rotate:-5,duration:1,ease:'back.out(1.8)',scrollTrigger:{trigger:'.retrato',start:'top 90%',once:true}});
- });
- ScrollTrigger.refresh();
-}
-
-addEventListener('pointermove',e=>{if(mover)$$('.cromo').forEach(c=>c.style.setProperty('--m',(e.clientX/innerWidth*70-35).toFixed(0)+'px'))},{passive:true});
+/* entradas: a lista inteira chega com mola; só transform, nada fica escondido esperando a rolagem */
+if(mover){const entra=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;entra.unobserve(e.target);
+ e.target.animate([{transform:e.target.matches('.retrato')?'translateY(60px) rotate(-5deg)':'translateY(34px) scale(.94)'},{transform:'none'}],{duration:400,easing:MOLA})}));
+ $$('.servs,.coments,.como ol,.retrato').forEach(e=>entra.observe(e))}
+addEventListener('pointermove',e=>{if(mover&&e.pointerType==='mouse')$$('.cromo').forEach(c=>c.style.setProperty('--m',(e.clientX/innerWidth*70-35).toFixed(0)+'px'))},{passive:true});
 /* ---- início ---- */
-A.pinta(null);
-const animava=mover;
-liga();
-if(animava){abertura();espalha('#E8457A',.6);if(atual===0){A.pinta('#E8457A',{espera:.5,passo:.25,dur:.5})}}
-B.pinta(esc.k,{pincel:false,dur:0,passo:0});
-addEventListener('resize',()=>{if(innerWidth!==+palco.dataset.w){palco.dataset.w=innerWidth;espalha(Q[atual][6])}});
-palco.dataset.w=innerWidth;
-document.fonts.ready.then(()=>{ScrollTrigger.refresh();window.__pronta=true});
+// medidas só depois do primeiro desenho, para não forçar o cálculo da página na carga
+requestAnimationFrame(()=>setTimeout(()=>{espalha('#E8457A',600,!mover);if(mover)abertura()}));
+if(mover){A.pinta(null);A.pinta('#E8457A',{espera:500,passo:80,dur:400})}else A.pinta('#E8457A');
+B.pinta(esc.k,{pincel:false,dur:0});
+// decodifica as outras fotos com a página ociosa, para o primeiro toque não esperar
+addEventListener('load',()=>setTimeout(()=>fts.forEach(f=>f.firstElementChild.decode().catch(()=>{})),1200));
+let largura=0;new ResizeObserver(([e])=>{const w=e.contentRect.width;if(largura&&w!==largura)espalha(Q[atual][6],0,true);largura=w}).observe(palco);
 })();
 </script>
 </body>
